@@ -99,7 +99,16 @@ def main():
     env = Environment(loader=FileSystemLoader([os.path.join(HERE, 'templates'), os.path.join(HERE, 'content')]),
                       autoescape=select_autoescape(['html']), trim_blocks=False, lstrip_blocks=False)
     css = open(os.path.join(HERE, 'assets', 'site.css'), 'rb').read()
-    env.globals.update(rel=rel, abs=abs_, stores=STORES, css_version=hashlib.md5(css).hexdigest()[:8])
+    icon_bits = b''.join([
+        open(os.path.join(HERE, f), 'rb').read()
+        for f in ('favicon.ico', 'favicon.png', 'apple-touch-icon.png',
+                  os.path.join('assets', 'img', 'icon-192.webp'),
+                  os.path.join('assets', 'img', 'icon-512.jpg'),
+                  os.path.join('assets', 'img', 'og-en.jpg'))
+    ])
+    env.globals.update(rel=rel, abs=abs_, stores=STORES,
+                       css_version=hashlib.md5(css).hexdigest()[:8],
+                       icon_version=hashlib.md5(icon_bits).hexdigest()[:8])
 
     # fresh output (keep nothing stale)
     if os.path.exists(OUT):
