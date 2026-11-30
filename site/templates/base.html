@@ -15,7 +15,7 @@
 <meta property="og:title" content="{{ page.og_title or page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ abs(page.url) }}">
-<meta property="og:image" content="{{ abs('/assets/img/og-en.jpg') }}">
+<meta property="og:image" content="{{ abs('/assets/img/og-en.jpg') }}?v={{ icon_version }}">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="{{ t.og_alt }}">
@@ -23,11 +23,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.og_title or page.title }}">
 <meta name="twitter:description" content="{{ page.description }}">
-<meta name="twitter:image" content="{{ abs('/assets/img/og-en.jpg') }}">
+<meta name="twitter:image" content="{{ abs('/assets/img/og-en.jpg') }}?v={{ icon_version }}">
 <meta name="twitter:image:alt" content="{{ t.og_alt }}">
-<link rel="icon" href="{{ rel('/favicon.ico') }}" sizes="any">
-<link rel="icon" href="{{ rel('/favicon.png') }}" type="image/png">
-<link rel="apple-touch-icon" href="{{ rel('/apple-touch-icon.png') }}">
+<link rel="icon" href="{{ rel('/favicon.ico') }}?v={{ icon_version }}" sizes="any">
+<link rel="icon" href="{{ rel('/favicon.png') }}?v={{ icon_version }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ rel('/apple-touch-icon.png') }}?v={{ icon_version }}">
 <link rel="stylesheet" href="{{ rel('/assets/site.css') }}?v={{ css_version }}">
 {%- for block in page.jsonld %}
 <script type="application/ld+json">{{ block }}</script>
@@ -37,7 +37,7 @@
 <a class="skip" href="#main">{{ t.skip }}</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="{{ rel(t.home) }}"><img src="{{ rel('/assets/img/icon-192.webp') }}" width="36" height="36" alt=""><span>Fridge Pick</span></a>
+    <a class="brand" href="{{ rel(t.home) }}"><img src="{{ rel('/assets/img/icon-192.webp') }}?v={{ icon_version }}" width="36" height="36" alt=""><span>Fridge Pick</span></a>
     <nav class="main-nav" aria-label="{{ t.nav_label }}">
       <a href="{{ rel(t.home) }}#features">{{ t.nav_features }}</a>
       <a href="{{ rel(t.manual) }}"{% if page.kind == 'manual' %} aria-current="page"{% endif %}>{{ t.nav_manual }}</a>
@@ -58,7 +58,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="footer-brand"><img src="{{ rel('/assets/img/icon-192.webp') }}" width="28" height="28" alt="" loading="lazy"> Fridge Pick: Quick Meal Ideas</p>
+      <p class="footer-brand"><img src="{{ rel('/assets/img/icon-192.webp') }}?v={{ icon_version }}" width="28" height="28" alt="" loading="lazy"> Fridge Pick: Quick Meal Ideas</p>
       <p>{{ t.footer_tagline }}</p>
       <p>{{ t.footer_contact }} <a href="mailto:dreamcomenull@gmail.com">dreamcomenull@gmail.com</a></p>
     </div>
