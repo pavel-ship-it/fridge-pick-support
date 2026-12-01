@@ -19,7 +19,7 @@ The following dish photos in Fridge Pick come from [Wikimedia Commons](https://c
 | `protein_shake.jpg` | [Protein shake.jpg](https://commons.wikimedia.org/wiki/File:Protein_shake.jpg) | Sandstein | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | `scrambled_tofu.jpg` | [Scrambled tofu (4974173542).jpg](https://commons.wikimedia.org/wiki/File:Scrambled_tofu_(4974173542).jpg) | waferboard | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `tuna_sandwich.jpg` | [Tuna salad sandwich (1).jpg](https://commons.wikimedia.org/wiki/File:Tuna_salad_sandwich_(1).jpg) | jeffreyw | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
-| `steamed_rice_beans.jpg` | [Rice and beans stew in bowl.jpg](https://commons.wikimedia.org/wiki/File:Rice_and_beans_stew_in_bowl.jpg) | daSupremo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `steamed_rice_beans.jpg` | [Red beans and rice.jpg](https://commons.wikimedia.org/wiki/File:Red_beans_and_rice.jpg) | Paul Goyette | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | `simple_salad.jpg` | [Side salad at Sainsbury's Low Hall, Chingford, London 1 top view.jpg](https://commons.wikimedia.org/wiki/File:Side_salad_at_Sainsbury%27s_Low_Hall,_Chingford,_London_1_top_view.jpg) | Acabashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `omelette.jpg` | [Omelette on a plate.jpg](https://commons.wikimedia.org/wiki/File:Omelette_on_a_plate.jpg) | Infrogmation of New Orleans | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `steamed_egg_custard.jpg` | [Chawanmushi - Traditional winter warmer - a small bowl of steamed egg custard with ingredients of the season (12274312843).jpg](https://commons.wikimedia.org/wiki/File:Chawanmushi_-_Traditional_winter_warmer_-_a_small_bowl_of_steamed_egg_custard_with_ingredients_of_the_season_(12274312843).jpg) | City Foodsters | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
@@ -37,15 +37,45 @@ The following dish photos in Fridge Pick come from [Wikimedia Commons](https://c
 | `sardines_on_toast.jpg` | [Sardines et pain grillé 01.jpg](https://commons.wikimedia.org/wiki/File:Sardines_et_pain_grill%C3%A9_01.jpg) | Arnaud 25 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `beef_broccoli_stir_fry.jpg` | [Beef and broccoli stir fry.jpg](https://commons.wikimedia.org/wiki/File:Beef_and_broccoli_stir_fry.jpg) | Joy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `steak_salad.jpg` | [Steak and salad - Massachusetts.jpg](https://commons.wikimedia.org/wiki/File:Steak_and_salad_-_Massachusetts.jpg) | Daderot | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `turkey_wrap.jpg` | [Turkey wrap from Spangles restaurant.jpg](https://commons.wikimedia.org/wiki/File:Turkey_wrap_from_Spangles_restaurant.jpg) | Ser Amantio di Nicolao | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `turkey_wrap.jpg` | [20111012-FNCS-LSC-0225 - Flickr - USDAgov.jpg](https://commons.wikimedia.org/wiki/File:20111012-FNCS-LSC-0225_-_Flickr_-_USDAgov.jpg) | U.S. Department of Agriculture | Public domain |
 | `turkey_tacos.jpg` | [Tacos with ground turkey - May 2023 - Sarah Stierch.jpg](https://commons.wikimedia.org/wiki/File:Tacos_with_ground_turkey_-_May_2023_-_Sarah_Stierch.jpg) | Missvain | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `chicken_stir_fry.jpg` | [MP - chicken stir fry 2.jpg](https://commons.wikimedia.org/wiki/File:MP_-_chicken_stir_fry_2.jpg) | Mark Pellegrini | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
 | `chicken_caesar_wrap.jpg` | [Wegmans Chicken Caesar Wheat Wrap.jpeg](https://commons.wikimedia.org/wiki/File:Wegmans_Chicken_Caesar_Wheat_Wrap.jpeg) | Dough4872 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `cheese_quesadilla.jpg` | [Quesadilla 2.jpg](https://commons.wikimedia.org/wiki/File:Quesadilla_2.jpg) | Popo le Chien | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `chickpea_stew.jpg` | [Moroccan Chickpea and Vegetable Stew (6750034613).jpg](https://commons.wikimedia.org/wiki/File:Moroccan_Chickpea_and_Vegetable_Stew_(6750034613).jpg) | Jennifer from Vancouver, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `egg_fried_rice.jpg` | [Fried Rice 1 (Eggs & Vegetables).jpg](https://commons.wikimedia.org/wiki/File:Fried_Rice_1_(Eggs_%26_Vegetables).jpg) | Gary Dee | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `fruit_salad.jpg` | [Mixed Fruit Salad in Dibrugarh,Assam,India.jpg](https://commons.wikimedia.org/wiki/File:Mixed_Fruit_Salad_in_Dibrugarh%2CAssam%2CIndia.jpg) | Nilotpal Hazarika123 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `lemon_chicken.jpg` | [レモンガーリックチキン.jpg](https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%A2%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%81%E3%82%AD%E3%83%B3.jpg) | Kichimaru | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `mushroom_toast.jpg` | [Mushrooms on toast - Lizzie's Cafe 2024-11-25.jpg](https://commons.wikimedia.org/wiki/File:Mushrooms_on_toast_-_Lizzie%27s_Cafe_2024-11-25.jpg) | Andy Li | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `potato_pancakes.jpg` | [Placki ziemniaczane - 2024.02.19.jpg](https://commons.wikimedia.org/wiki/File:Placki_ziemniaczane_-_2024.02.19.jpg) | Aw58 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `tomato_soup.jpg` | [Vegan tomato bisque.jpg](https://commons.wikimedia.org/wiki/File:Vegan_tomato_bisque.jpg) | Scudsvlad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `vegetable_stir_fry.jpg` | [Stir-fried vegetables with curry spice and oyster sauce (4631368285).jpg](https://commons.wikimedia.org/wiki/File:Stir-fried_vegetables_with_curry_spice_and_oyster_sauce_(4631368285).jpg) | pelican from Tokyo, Japan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `bruschetta.jpg` | [The Plaza Bistro - July 2024 - Sarah Stierch 01.jpg](https://commons.wikimedia.org/wiki/File:The_Plaza_Bistro_-_July_2024_-_Sarah_Stierch_01.jpg) | Missvain | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 Three older dish photos come from [Unsplash](https://unsplash.com) and are used under the [Unsplash License](https://unsplash.com/license):
 
 - `yoghurt_fruit.jpg`: [Sliced strawberries in clear glass jar with cream](https://unsplash.com/photos/lK1Q5RyD6tc) by [Karly Gomez](https://unsplash.com/@karlygomez)
 - `oatmeal.jpg`: [oatmeal with fruit](https://images.unsplash.com/photo-1517673400267-0251440c45dc) (Unsplash)
 - `toast_avocado.jpg`: [avocado toast](https://images.unsplash.com/photo-1541519227354-08fa5d50c44d) (Unsplash)
+
+
+## Photos used in earlier app versions
+
+Older builds of the app still show these photos under the same filenames. The current photo for each file is in the table above.
+
+| App file | Dish | Original work | Author | License |
+|---|---|---|---|---|
+| `cheese_quesadilla.jpg` | Cheese quesadilla | [Cheese quesadilla.jpg](https://commons.wikimedia.org/wiki/File:Cheese_quesadilla.jpg) | Corn cheese | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `chickpea_stew.jpg` | Chickpea stew | [Nohut yahnisi (etsiz).jpg](https://commons.wikimedia.org/wiki/File:Nohut_yahnisi_(etsiz).jpg) | E4024 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `egg_fried_rice.jpg` | Egg fried rice | [Egg Fried Rice.jpg](https://commons.wikimedia.org/wiki/File:Egg_Fried_Rice.jpg) | Gaurav Dhwaj Khadka | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `fruit_salad.jpg` | Fruit salad | [Fruit Salad 4.jpg](https://commons.wikimedia.org/wiki/File:Fruit_Salad_4.jpg) | Gaurav Dhwaj Khadka | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `lemon_chicken.jpg` | Lemon chicken | [Grilled Chicken Breasts (28905381261).jpg](https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Breasts_(28905381261).jpg) | Sharon Chen | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `mushroom_toast.jpg` | Mushroom toast | [Mushroom on Toast - The Canopy 2025-06-08.jpg](https://commons.wikimedia.org/wiki/File:Mushroom_on_Toast_-_The_Canopy_2025-06-08.jpg) | Andy Li | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `potato_pancakes.jpg` | Potato pancakes (draniki) | [Potato pancakes.jpg](https://commons.wikimedia.org/wiki/File:Potato_pancakes.jpg) | Daniel Spils | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `steamed_rice_beans.jpg` | Steamed rice + beans | [Rice and beans stew in bowl.jpg](https://commons.wikimedia.org/wiki/File:Rice_and_beans_stew_in_bowl.jpg) | daSupremo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `turkey_wrap.jpg` | Turkey wrap | [Turkey wrap from Spangles restaurant.jpg](https://commons.wikimedia.org/wiki/File:Turkey_wrap_from_Spangles_restaurant.jpg) | Ser Amantio di Nicolao | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `tomato_soup.jpg` | Tomato soup | [Tomato soup.jpg](https://commons.wikimedia.org/wiki/File:Tomato_soup.jpg) | Stuart Spivack | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `vegetable_stir_fry.jpg` | Vegetable stir-fry | [Delicious Homemade Vegetable Stir Fry in Pan](https://www.pexels.com/photo/delicious-homemade-vegetable-stir-fry-in-pan-37261926/) | Gu Ko | [Pexels License](https://www.pexels.com/license/) |
+| `bruschetta.jpg` | Bruschetta | [Bruschetta.jpg](https://commons.wikimedia.org/wiki/File:Bruschetta.jpg) | Popo le Chien | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 Thank you to all the photographers. If you are an author and believe a credit is wrong or missing, please email [dreamcomenull@gmail.com](mailto:dreamcomenull@gmail.com).

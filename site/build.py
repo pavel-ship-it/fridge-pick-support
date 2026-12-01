@@ -59,7 +59,7 @@ PAGES = {
     'terms': dict(title='Terms of Use – Fridge Pick', crumb='Terms of Use',
                   description='Terms of use for the Fridge Pick app for iPhone and Android: license, reference-only recipe and nutrition content, allergen disclaimer and photo licenses.'),
     'credits': dict(title='Photo Credits – Fridge Pick', crumb='Photo Credits',
-                    description='Authors and licenses of the dish photos used in Fridge Pick, from Wikimedia Commons (Creative Commons) and Unsplash.'),
+                    description='Authors and licenses of the dish photos used in Fridge Pick, from Wikimedia Commons (Creative Commons) and Unsplash, plus an earlier Pexels photo.'),
 }
 
 
