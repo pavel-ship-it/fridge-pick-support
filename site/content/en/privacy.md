@@ -7,13 +7,13 @@ lang: en
 # Privacy Policy
 
 **Fridge Pick** (iOS; Android version coming soon)
-Effective date: 12 December 2026
+Effective date: 27 October 2026
 
-Fridge Pick is developed by Pavel Yakimenko ("I", "me", "we"). This policy explains what happens to your information when you use the app.
+Fridge Pick is developed by Pavel Yakimenko ("I", "me"). This policy explains what happens to your information when you use the app.
 
 ### Summary
 
-We don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and we can’t access them.
+I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.
 
 Fridge Pick has no accounts, no analytics, no ads and no tracking, and no server of its own. The app makes no network requests of its own and works fully offline. Everything you enter is stored on your device. It is never sent to me or to anyone else, and I have no access to it.
 

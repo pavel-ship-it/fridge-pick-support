@@ -35,6 +35,7 @@
 
 <h2 id="getting-started">1. Getting started</h2>
 <p>Install Fridge Pick from the App Store and open it. The Android version is coming soon. There is nothing to sign up for, and the app works without an internet connection.</p>
+<p class="note version-note">This manual describes version 1.2. Some screens look different in older versions; short notes like this one point out the differences. You can see your version in <span class="ui">Settings</span>, under Help &amp; about.</p>
 <p>The first time you open it, a short <a href="#first-setup">setup</a> asks about your allergies, your kitchen, ingredients you don’t like and what’s in your fridge. At the end it offers a <a href="#tour">quick tour</a> of the app. You can change every answer later in <span class="ui">Settings</span>.</p>
 <p>You land on <span class="ui">Home</span>, which suggests what to cook from what’s at home. A good next step, if you skipped the fridge, is to open <a href="#my-fridge">Fridge</a> and tick what you have.</p>
 <p>A glass tab bar floats along the bottom, the same on every iPhone. The screen shows through the blurred bar. The tabs are <span class="ui">Home</span>, <span class="ui">Cookbook</span>, <span class="ui">Fridge</span> and <span class="ui">Plan</span>. <span class="ui">Fridge</span> opens My fridge. <span class="ui">Plan</span> opens the week plan. The Cookbook is a tab of its own, and the <span class="ui">Whole cookbook</span> link on Home takes you there too. A gear on Home and on the Cookbook opens <span class="ui">Settings</span>. The round <span class="ui">I’m hungry</span> button floats on the Cookbook, above the tab bar.</p>
@@ -50,6 +51,9 @@
 <p>Tap <span class="ui">Next</span> to move on, <span class="ui">Back</span> to go back, and <span class="ui">Finish</span> on the last step. <span class="ui">Skip</span> at the top of a step moves on and keeps what was saved before, which are the defaults on a fresh install. Setup counts as done once you finish or skip the last step; if you close the app halfway, it is shown again the next time you open it.</p>
 <p>After <span class="ui">Finish</span>, the last screen says <span class="ui long">All set! Want a quick tour of what the app can do?</span> with <span class="ui">Show</span> and <span class="ui">Later</span>. See <a href="#tour">The quick tour</a>.</p>
 <p>To go through setup again, open <span class="ui long">Settings → Run setup again</span>. It starts from your saved answers, ends with <span class="ui">Done</span> and has no tour question. If you used Fridge Pick before this setup existed and already saved your allergies, you are not shown setup.</p>
+<div class="clear"></div>
+
+<p class="note version-note">In versions before 1.2, the first setup looks simpler: it has the same three steps (allergies, preferences, fridge), but smaller headings and no tour offer at the end.</p>
 <div class="clear"></div>
 
 <h2 id="tour">3. The quick tour</h2>
@@ -72,6 +76,9 @@
   <li><span class="ui">Share a recipe</span>: on a dish page, send a recipe to a friend as a picture card and as text.</li>
 </ol>
 <p>If a button is not on screen, that tip is skipped.</p>
+<div class="clear"></div>
+
+<p class="note version-note">The quick tour and <span class="ui">Show tutorial again</span> are new in version 1.2.</p>
 <div class="clear"></div>
 
 <h2 id="home">4. Home</h2>
@@ -102,6 +109,7 @@
 <h2 id="cookbook">5. Cookbook and dish cards</h2>
 {{ shot('08_cookbook', 'Cookbook: a grid of dish cards with filters such as Can make now, fridge hints, an I’m hungry button, and a glass tab bar with Cookbook selected', 'The cookbook', cls='side-shot') }}
 <p>The <span class="ui">Cookbook</span> is a tab on the tab bar and holds the full list of dishes, as photo cards. The title is Fridge Pick. Dishes you have never made come first, followed by the ones you haven’t had for the longest time, so the grid keeps your meals varied.</p>
+<p class="note version-note">The Cookbook has been a tab since version 1.1. In versions before 1.2, a list button in the top bar of Home also opened it; version 1.2 removed that button because the tab does the same.</p>
 <p>Each card can show:</p>
 <ul>
   <li><strong>Name and time</strong>, for example “~8 min”.</li>
@@ -218,6 +226,7 @@
   <li>Tap <span class="ui">Fill week</span>. The button floats above the tab bar, at the bottom right; the same command is in the ⋮ menu. Each tap adds one more dish to every day that has room.</li>
   <li>Tap again for a second or third dish per day.</li>
 </ol>
+<p class="note version-note">In versions before 1.2, the floating Fill week button sits lower and can be partly hidden behind the tab bar. If you can’t tap it, use <span class="ui">Fill week</span> in the ⋮ menu.</p>
 <p>Fill week keeps your existing picks, never puts the same dish twice on one day, spreads dishes across the week, and prefers dishes you haven’t had lately. It only uses dishes that suit your allergies, excluded ingredients and kitchen, and never uses hidden dishes.</p>
 <h3>Add or replace a dish by hand</h3>
 <ul>
@@ -292,7 +301,7 @@
 <div class="clear"></div>
 
 <h2 id="allergies">17. Settings: Allergies</h2>
-<p>Choose your allergens and intolerances from 11 common ones: Gluten, Dairy / lactose, Eggs, Peanuts, Tree nuts, Soy, Fish, Shellfish, Sesame, Celery and Mustard.</p>
+<p>Choose your allergens and intolerances from 12 common ones: Gluten, Dairy / lactose, Eggs, Peanuts, Tree nuts, Soy, Fish, Shellfish, Sesame, Celery, Mustard and Mushrooms.</p>
 <ol class="how">
   <li>Open <span class="ui">Settings → Allergies</span>.</li>
   <li>Tap everything you avoid, or <span class="ui">None</span>.</li>
@@ -321,11 +330,13 @@
 
 <h2 id="privacy-data">19. Your data, sync and backup</h2>
 <p>Fridge Pick works fully offline, and there’s no account.</p>
-<p>We don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and we can’t access them.</p>
+<p>I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.</p>
 <h3>iCloud sync on iPhone</h3>
 <p>If you are signed in to iCloud, your settings and personal data sync across your own Apple devices and come back after a reinstall. This covers the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, which dishes you liked, hid or cooked and when, and the dishes you added. Use the same Apple Account on each device. <span class="ui">Settings → iCloud Sync</span> shows the status: “On”, “Last synced …”, or a hint to sign in to iCloud on this device.</p>
+<p class="note version-note">iCloud sync is new in version 1.2. In versions before 1.2 there is no iCloud Sync setting, and your data stays on the device where you entered it.</p>
 <h3>Backup on Android</h3>
 <p>The Android version is coming soon. It will use Android’s Auto Backup: your settings and data are saved to your own Google account, as part of your Google backup, and restored after a reinstall or when you set up a new phone. This depends on your phone’s backup settings.</p>
+<p class="note version-note">Auto Backup is set up from version 1.2.</p>
 <h3>Deleting your data</h3>
 <p>Uninstalling the app removes its data from that device. A copy kept in your own iCloud or Google account stays there until you remove it in your iCloud or Google account settings. Details are in the <a href="{{ rel('/privacy') }}">Privacy Policy</a>.</p>
 
