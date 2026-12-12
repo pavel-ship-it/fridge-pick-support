@@ -2,17 +2,17 @@
  {
   "id": "faq-account",
   "q": "Do I need an account to use Fridge Pick?",
-  "a": "<p>No. There is no sign-up or sign-in. Open the app and start using it right away.</p>"
+  "a": "<p>No. There is no sign-up or sign-in. Open the app and start using it right away. To sync across your Apple devices you only need to be signed in to iCloud on them, as you already are for the rest of your phone.</p>"
  },
  {
   "id": "faq-offline",
   "q": "Does Fridge Pick work offline?",
-  "a": "<p>Yes. All dishes, recipes and photos are built into the app, and it never connects to the internet. You only need a connection to install or update it from the App Store. The Android version is coming soon.</p>"
+  "a": "<p>Yes. All dishes, recipes and photos are built into the app, so it works fully offline. You only need a connection to install or update it from the App Store, or to open the manual or support pages in your browser. The Android version is coming soon.</p>"
  },
  {
   "id": "faq-missing-dishes",
   "q": "Why don’t I see some dishes in the Cookbook?",
-  "a": "<p>A dish is left off the Cookbook when you hid it, when it contains one of your allergens (with <span class=\"ui\">Hide dishes with my allergens</span> on), when it needs an ingredient you excluded, or when a filter is on. <span class=\"ui\">Seasonal</span> keeps only dishes tagged for the current season, so all-year dishes stay off that chip. Tap <span class=\"ui\">Clear filters</span> if nothing matches, and check the tabs in <span class=\"ui\">Settings → Menu</span> to see every dish and why it isn’t shown. Home uses the same allergy, exclusion and kitchen rules, and it also skips dishes you cooked today or yesterday.</p>"
+  "a": "<p>A dish is left off the Cookbook when you hid it, when it contains one of your allergens (with <span class=\"ui long\">Hide dishes with my allergens</span> on), when it needs an ingredient you excluded, or when a filter is on. <span class=\"ui\">Seasonal</span> keeps only dishes tagged for the current season, so all-year dishes stay off that chip. Tap <span class=\"ui\">Clear filters</span> if nothing matches, and check the tabs in <span class=\"ui\">Settings → Menu</span> to see every dish and why it isn’t shown. Home uses the same allergy, exclusion and kitchen rules, and it also skips dishes you cooked today or yesterday.</p>"
  },
  {
   "id": "faq-unhide",
@@ -61,13 +61,28 @@
  },
  {
   "id": "faq-sync",
-  "q": "Can I use my data on another phone?",
-  "a": "<p>There are no accounts and no sync, so your fridge, plan, lists and settings stay on the device where you entered them. Your phone’s own backup (iCloud or Google) may include app data, depending on your system settings.</p>"
+  "q": "Does Fridge Pick sync across my Apple devices (iCloud)?",
+  "a": "<p>Yes. If you are signed in to the same Apple Account with iCloud on your iPhone and iPad, your settings and personal data sync between them through your own private iCloud: the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, the dishes you liked, hid or cooked and when, and the dishes you added. Open <span class=\"ui\">Settings → iCloud Sync</span> to see the status. If you are not signed in to iCloud, nothing is synced and the app works as before. Fridge Pick has no accounts and no servers, and we can’t access your data.</p>"
+ },
+ {
+  "id": "faq-backup",
+  "q": "Will my settings come back after I reinstall the app or get a new phone?",
+  "a": "<p>On iPhone, yes, if you are signed in to iCloud: your settings and personal data return from your own iCloud when you reinstall Fridge Pick or open it on a new iPhone with the same Apple Account. On Android, which is coming soon, Google’s built-in Auto Backup will save the app’s data to your Google account and restore it after a reinstall or when you set up a new phone, as long as backup is switched on in your phone’s settings. We don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and we can’t access them.</p>"
+ },
+ {
+  "id": "faq-tour",
+  "q": "How do I see the quick tour or the setup again?",
+  "a": "<p>Open <span class=\"ui long\">Settings → Show tutorial again</span> to replay the quick tour of the main screens. To answer the setup questions again, use <span class=\"ui long\">Settings → Run setup again</span>; it starts from your saved answers and has no tour question.</p>"
+ },
+ {
+  "id": "faq-rate",
+  "q": "Why does the app sometimes ask me to rate it?",
+  "a": "<p>After you have cooked a few dishes, Fridge Pick may occasionally show the standard rating prompt from Apple (or Google on Android). It is optional, you can ignore it, and it is never shown in your first session. The rating prompt is handled by the system, and Fridge Pick receives no data from it.</p>"
  },
  {
   "id": "faq-delete",
   "q": "How do I delete my data?",
-  "a": "<p>You can clear parts of it in the app: <span class=\"ui\">Clear all</span> in My fridge, <span class=\"ui\">Clear week</span> in the week plan, <span class=\"ui\">Reset</span> in the shopping list. To delete everything at once, uninstall the app.</p>"
+  "a": "<p>You can clear parts of it in the app: <span class=\"ui\">Clear all</span> in My fridge, <span class=\"ui\">Clear week</span> in the week plan, <span class=\"ui\">Reset</span> in the shopping list. Uninstalling the app removes its data from that device. If iCloud sync was on, a copy also stays in your own iCloud account, and on Android the app’s backup stays in your own Google account, until you remove it in your iCloud or Google account settings. We can’t access or delete those copies for you.</p>"
  },
  {
   "id": "faq-photos",

@@ -36,12 +36,13 @@
 <section class="section narrow" aria-labelledby="about">
   <h2 id="about">What is Fridge Pick?</h2>
   <p>Fridge Pick is a small recipe and meal-planning app for the moment you open the fridge and don’t know what to eat. It comes with quick dishes, from oatmeal, omelettes and toasties to Greek salad and salmon with rice, each ready in 15 minutes or less. Every dish has a photo, a step-by-step recipe, approximate nutrition per serving and its common allergens.</p>
-  <p>Tell the app which products you have, and <span class="ui">Home</span> leads with a dish you can make from that food. The <span class="ui">Cookbook</span> lists the rest and what’s missing. Tell it about your allergies, the ingredients you never cook with and the appliances in your kitchen, and it only suggests dishes that suit you. Everything happens on your phone: there is no account, no internet connection and no data collection.</p>
+  <p>Tell the app which products you have, and <span class="ui">Home</span> leads with a dish you can make from that food. The <span class="ui">Cookbook</span> lists the rest and what’s missing. Tell it about your allergies, the ingredients you never cook with and the appliances in your kitchen, and it only suggests dishes that suit you. There is no account and no data collection, and the app works fully offline. A short first setup asks about allergies, your kitchen, ingredients you don’t like and your fridge, and an optional quick tour shows you around.</p>
 </section>
 
 <section class="section" aria-labelledby="how">
   <h2 id="how">How it works</h2>
   <ol class="steps">
+    <li><strong>Set up in a minute.</strong> On first launch, answer a few big questions about allergies, your kitchen equipment, ingredients you don’t like and your fridge. Then take the optional <a href="{{ rel('/manual/') }}#tour">quick tour</a>.</li>
     <li><strong>Tick what you have.</strong> Open <span class="ui">My fridge</span> and tap the products you have at home. Salt, pepper, oil and water count as always there.</li>
     <li><strong>See what you can cook.</strong> <span class="ui">Home</span> leads with a dish that fits what’s at home. On the <span class="ui">Cookbook</span>, turn on <span class="ui">Can make now</span>, or look at the hint on each dish: “Can make now”, “Missing: tomato” or “You have 4/7”.</li>
     <li><strong>Cook and remember.</strong> Follow the recipe, then tap <span class="ui">I made this</span>. Fridge Pick remembers when you last had each dish and mixes things up.</li>
@@ -52,16 +53,19 @@
   <h2 id="features-h">Features</h2>
   <ul class="cards">
     <li class="card"><span class="ico" aria-hidden="true">🏠</span><h3>Home</h3><p>A glass tab bar along the bottom: <span class="ui">Home</span>, <span class="ui">Cookbook</span>, <span class="ui">Fridge</span> and <span class="ui">Plan</span>. Home leads with a dish you can cook from what’s at home, and says <span class="ui">In season</span> when the season is why it’s first.</p><a class="more" href="{{ rel('/manual/') }}#home">How Home works</a></li>
+    <li class="card"><span class="ico" aria-hidden="true">📖</span><h3>Cookbook</h3><p>Every dish in its own tab on the tab bar, as photo cards with filters, fridge hints and an <span class="ui">I’m hungry</span> button.</p><a class="more" href="{{ rel('/manual/') }}#cookbook">About the Cookbook</a></li>
     <li class="card"><span class="ico" aria-hidden="true">🧊</span><h3>My fridge</h3><p>Pick from more than 60 common products, search, or add your own. Fresh fruit is its own section, one chip per fruit, and a dish such as fruit salad or yoghurt accepts any suitable fruit.</p><a class="more" href="{{ rel('/manual/') }}#my-fridge">How to use My fridge</a></li>
     <li class="card"><span class="ico" aria-hidden="true">⚡</span><h3>Quick dishes</h3><p>Simple recipes for 15 minutes or less, with photos, ingredients, steps and nutrition per serving: calories, protein, carbs and fat.</p><a class="more" href="{{ rel('/manual/') }}#dish-page">About dish pages</a></li>
     <li class="card"><span class="ico" aria-hidden="true">🔎</span><h3>Handy filters</h3><p>Favorites, Quick (about 5 minutes), Not eaten lately, Can make now, Seasonal and food groups such as Eggs or Dairy. Combine them as you like.</p><a class="more" href="{{ rel('/manual/') }}#filters">All filters</a></li>
     <li class="card"><span class="ico" aria-hidden="true">🍽️</span><h3>I’m hungry</h3><p>Answer up to four quick questions (time, hunger, craving, your fridge) and get 3–5 dishes with a reason for each.</p><a class="more" href="{{ rel('/manual/') }}#im-hungry">Try I’m hungry</a></li>
-    <li class="card"><span class="ico" aria-hidden="true">📅</span><h3>Week plan</h3><p>Plan the next 7 days with up to 3 dishes a day. <span class="ui">Fill week</span> adds a varied dish to every day; remove one and get 3 replacements.</p><a class="more" href="{{ rel('/manual/') }}#week-plan">Plan your week</a></li>
+    <li class="card"><span class="ico" aria-hidden="true">📅</span><h3>Week plan</h3><p>Plan the next 7 days with up to 3 dishes a day. The <span class="ui">Fill week</span> button above the tab bar adds a varied dish to every day; remove one and get 3 replacements.</p><a class="more" href="{{ rel('/manual/') }}#week-plan">Plan your week</a></li>
     <li class="card"><span class="ico" aria-hidden="true">🛒</span><h3>Shopping list</h3><p>Built from your week plan and the items you add from dish pages. Products already in your fridge are set aside. Share it as a text checklist.</p><a class="more" href="{{ rel('/manual/') }}#shopping-list">Shopping list guide</a></li>
     <li class="card"><span class="ico" aria-hidden="true">📤</span><h3>Share recipe cards</h3><p>Send any dish as a picture card with the photo, time, nutrition, ingredients and steps, plus the recipe as text.</p><a class="more" href="{{ rel('/manual/') }}#share">Share a recipe</a></li>
     <li class="card"><span class="ico" aria-hidden="true">🥜</span><h3>Allergies &amp; dislikes</h3><p>Choose from 11 common allergens and exclude any ingredient you never cook with. Unsuitable dishes are hidden or clearly marked.</p><a class="more" href="{{ rel('/manual/') }}#allergies">Set up allergies</a></li>
-    <li class="card"><span class="ico" aria-hidden="true">♨️</span><h3>Fits your kitchen</h3><p>Stove, oven, steam cooker, microwave, toaster or blender: recipes switch to a method you can use. No microwave? It’s never suggested.</p><a class="more" href="{{ rel('/manual/') }}#kitchen">Kitchen settings</a></li>
+    <li class="card"><span class="ico" aria-hidden="true">♨️</span><h3>Fits your kitchen</h3><p>Stove, oven, air fryer, steam cooker, microwave, toaster, blender or multicooker: recipes switch to a method you can use. No microwave? It’s never suggested.</p><a class="more" href="{{ rel('/manual/') }}#kitchen">Kitchen settings</a></li>
     <li class="card"><span class="ico" aria-hidden="true">❤️</span><h3>Favorites &amp; your own dishes</h3><p>Heart the dishes you love, hide the ones you don’t, and add your own recipes with ingredients and steps.</p><a class="more" href="{{ rel('/manual/') }}#menu">Manage your menu</a></li>
+    <li class="card"><span class="ico" aria-hidden="true">🧭</span><h3>Setup and quick tour</h3><p>A friendly first setup with large questions, then an optional tour of seven tips. Replay it any time with <span class="ui">Show tutorial again</span> in Settings.</p><a class="more" href="{{ rel('/manual/') }}#first-setup">How setup works</a></li>
+    <li class="card"><span class="ico" aria-hidden="true">☁️</span><h3>Sync and backup</h3><p>On iPhone, your settings and personal data sync across your Apple devices through your own iCloud. Android Auto Backup will bring them back after a reinstall or on a new phone.</p><a class="more" href="{{ rel('/manual/') }}#privacy-data">How sync and backup work</a></li>
     <li class="card"><span class="ico" aria-hidden="true">⚖️</span><h3>Units</h3><p><span class="ui">Auto</span> follows the phone’s region and measurement settings. Or switch to <span class="ui">Metric</span> or <span class="ui">Imperial</span> in Settings. Nutrition stays in grams.</p><a class="more" href="{{ rel('/manual/') }}#units">Units in Settings</a></li>
   </ul>
 </section>
@@ -69,6 +73,7 @@
 <section class="section" aria-labelledby="shots">
   <h2 id="shots">Screenshots</h2>
   <div class="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
+    {{ shot('10_setup', 'First setup: a large greeting, Hi! Let’s set the app up for you, and the question Do you have any allergies? with allergen chips', 'First setup', cls='shot marketing', h_ratio=2868/1320) }}
     {{ shot('01_home', 'Home: a hero dish card with an In season line, fridge chips, and a glass tab bar for Home, Cookbook, Fridge and Plan', 'Home') }}
     {{ shot('08_cookbook', 'Cookbook: a grid of dish cards with filters such as Can make now, fridge hints, an I’m hungry button, and a glass tab bar with Cookbook selected', 'Cookbook') }}
     {{ shot('02_recipe', 'Omelette dish page: all ingredients ticked, a You have everything line and the I made this button', 'Dish page with recipe') }}
@@ -78,16 +83,19 @@
     {{ shot('06_shopping_list', 'Shopping list for planned dishes, with checkboxes and a Reset button', 'Shopping list') }}
     {{ shot('07_my_fridge', 'My fridge: the Fruits section with individual fruit chips such as Apple, Banana and Strawberry, and a glass tab bar with Fridge selected', 'My fridge') }}
     {{ shot('09_settings_units', 'Settings: the Units setting with Auto, Metric and Imperial; Auto is selected', 'Units') }}
+    {{ shot('11_kitchen', 'Kitchen settings: switches for stove, oven, air fryer, steam cooker, microwave, toaster, blender and multicooker, and two preference switches', 'Kitchen', cls='shot marketing', h_ratio=2868/1320) }}
+    {{ shot('12_tour', 'The quick tour: the screen is dimmed and a Four tabs tip with Skip and Next buttons points at the tab bar', 'Quick tour', cls='shot marketing', h_ratio=2868/1320) }}
   </div>
 </section>
 
 <section class="band narrow" aria-labelledby="private">
   <h2 id="private">Private and offline by design</h2>
   <ul class="checks">
-    <li>Works fully offline. All dishes, recipes and photos are built in, and the app never connects to the internet.</li>
+    <li>Works fully offline. All dishes, recipes and photos are built in.</li>
     <li>No account, sign-up or sign-in.</li>
-    <li>No analytics, ads or tracking. Your fridge, plan, lists and settings stay on your device.</li>
+    <li>No analytics, ads or tracking.</li>
   </ul>
+  <p>We don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and we can’t access them.</p>
   <p>Read the <a href="{{ rel('/privacy') }}">Privacy Policy</a>.</p>
 </section>
 
