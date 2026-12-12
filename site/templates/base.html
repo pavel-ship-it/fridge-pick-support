@@ -10,25 +10,35 @@
 <meta name="theme-color" content="#7be993">
 <meta name="author" content="Pavel Yakimenko">
 <meta name="robots" content="{{ page.robots or 'index, follow, max-image-preview:large' }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ page.og_type or 'website' }}">
 <meta property="og:site_name" content="Fridge Pick">
 <meta property="og:title" content="{{ page.og_title or page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ abs(page.url) }}">
+{%- if page.og_image %}
+<meta property="og:image" content="{{ page.og_image }}">
+{%- else %}
 <meta property="og:image" content="{{ abs('/assets/img/og-en.jpg') }}?v={{ icon_version }}">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
+{%- endif %}
 <meta property="og:image:alt" content="{{ t.og_alt }}">
 <meta property="og:locale" content="{{ t.locale }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.og_title or page.title }}">
 <meta name="twitter:description" content="{{ page.description }}">
-<meta name="twitter:image" content="{{ abs('/assets/img/og-en.jpg') }}?v={{ icon_version }}">
+<meta name="twitter:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ abs('/assets/img/og-en.jpg') }}?v={{ icon_version }}{% endif %}">
 <meta name="twitter:image:alt" content="{{ t.og_alt }}">
 <link rel="icon" href="{{ rel('/favicon.ico') }}?v={{ icon_version }}" sizes="any">
 <link rel="icon" href="{{ rel('/favicon.png') }}?v={{ icon_version }}" type="image/png">
 <link rel="apple-touch-icon" href="{{ rel('/apple-touch-icon.png') }}?v={{ icon_version }}">
 <link rel="stylesheet" href="{{ rel('/assets/site.css') }}?v={{ css_version }}">
+{%- if page.article and page.article.date %}
+<meta property="article:published_time" content="{{ page.article.date }}">
+{%- endif %}
+{%- if page.article and (page.article.updated or page.article.date) %}
+<meta property="article:modified_time" content="{{ page.article.updated or page.article.date }}">
+{%- endif %}
 {%- for block in page.jsonld %}
 <script type="application/ld+json">{{ block }}</script>
 {%- endfor %}
@@ -42,6 +52,9 @@
       <a href="{{ rel(t.home) }}#features">{{ t.nav_features }}</a>
       <a href="{{ rel(t.manual) }}"{% if page.kind == 'manual' %} aria-current="page"{% endif %}>{{ t.nav_manual }}</a>
       <a href="{{ rel(t.support) }}"{% if page.kind == 'support' %} aria-current="page"{% endif %}>{{ t.nav_support }}</a>
+      {%- if has_articles %}
+      <a href="{{ rel(t.articles) }}"{% if page.kind in ('article', 'articles') %} aria-current="page"{% endif %}>{{ t.nav_articles }}</a>
+      {%- endif %}
     </nav>
   </div>
 </header>
@@ -67,6 +80,9 @@
         <li><a href="{{ rel(t.home) }}">{{ t.nav_home }}</a></li>
         <li><a href="{{ rel(t.manual) }}">{{ t.nav_manual }}</a></li>
         <li><a href="{{ rel(t.support) }}">{{ t.nav_support }}</a></li>
+        {%- if has_articles %}
+        <li><a href="{{ rel(t.articles) }}">{{ t.nav_articles }}</a></li>
+        {%- endif %}
         <li><a href="{{ rel(t.privacy) }}">{{ t.nav_privacy }}</a></li>
         <li><a href="{{ rel(t.terms) }}">{{ t.nav_terms }}</a></li>
         <li><a href="{{ rel(t.credits) }}">{{ t.nav_credits }}</a></li>

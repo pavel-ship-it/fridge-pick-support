@@ -18,3 +18,4 @@ python3 -m venv .venv && .venv/bin/pip install jinja2 markdown
 - `site/config.json` — base URL, `lastmod`, and **store links**: set `stores.app_store` / `stores.google_play`
   to the public URLs and rebuild; the badges appear on the home page (inside the `STORE-BADGES` markers)
   and as `sameAs` / `installUrl` in the MobileApplication JSON-LD.
+- `site/content/en/articles/` — Markdown articles, published at `/articles/<slug>/` with an index at `/articles/`. Format: [`site/ARTICLES.md`](site/ARTICLES.md).
