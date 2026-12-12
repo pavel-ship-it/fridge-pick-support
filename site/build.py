@@ -55,7 +55,7 @@ PAGES = {
     'support': dict(title='Support – Fridge Pick', crumb='Support',
                     description='Get help with Fridge Pick: contact the developer, report a bug, and read answers about your data, offline use, allergen labels and dish photos.'),
     'privacy': dict(title='Privacy Policy – Fridge Pick', crumb='Privacy Policy',
-                    description='Fridge Pick collects no data. It works fully offline and has no accounts, analytics or ads. Your settings can be backed up only to your own iCloud or Google account, and I can’t access them.'),
+                    description='Fridge Pick collects no data. It works fully offline and has no accounts, analytics or ads. Your data can be backed up only to your own iCloud or Google account, and I can’t access it.'),
     'terms': dict(title='Terms of Use – Fridge Pick', crumb='Terms of Use',
                   description='Terms of use for the Fridge Pick app for iPhone (Android version coming soon): license, reference-only recipe and nutrition content, allergen disclaimer and photo licenses.'),
     'credits': dict(title='Photo Credits – Fridge Pick', crumb='Photo Credits',
@@ -335,7 +335,7 @@ def home_ld(page):
         'Allergy filters (12 common allergens) and excluded ingredients',
         'Recipes adapt to your kitchen appliances, including an air fryer and a multicooker',
         'A friendly first setup and an optional quick tour of seven tips',
-        'Settings and personal data sync across your Apple devices through your own iCloud',
+        'Your data syncs across your Apple devices through your own iCloud',
         'Favorites, your own dishes, works fully offline with no account',
     ]
     app = {

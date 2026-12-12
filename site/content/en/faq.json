@@ -62,12 +62,12 @@
  {
   "id": "faq-sync",
   "q": "Does Fridge Pick sync across my Apple devices (iCloud)?",
-  "a": "<p>Yes. If you are signed in to the same Apple Account with iCloud on your iPhone and iPad, your settings and personal data sync between them through your own private iCloud: the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, the dishes you liked, hid or cooked and when, and the dishes you added. Open <span class=\"ui\">Settings → iCloud Sync</span> to see the status. If you are not signed in to iCloud, nothing is synced and the app works as before. Fridge Pick has no accounts and no servers, and I can’t access your data.</p>"
+  "a": "<p>Yes. If you are signed in to the same Apple Account with iCloud on your iPhone and iPad, your data syncs between them through your own private iCloud: the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan and shopping list checkmarks, which dishes you liked, hid or cooked and when, the dishes you added, and your swipe deck picks. Open <span class=\"ui\">Settings → iCloud Sync</span> to see the status. If you are not signed in to iCloud, nothing is synced and the app works as before. Fridge Pick has no accounts and no servers, and I can’t access your data.</p>"
  },
  {
   "id": "faq-backup",
   "q": "Will my settings come back after I reinstall the app or get a new phone?",
-  "a": "<p>On iPhone, yes, if you are signed in to iCloud: your settings and personal data return from your own iCloud when you reinstall Fridge Pick or open it on a new iPhone with the same Apple Account. On Android, which is coming soon, Google’s built-in Auto Backup will save the app’s data to your Google account and restore it after a reinstall or when you set up a new phone, as long as backup is switched on in your phone’s settings. I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.</p>"
+  "a": "<p>On iPhone, yes, if you are signed in to iCloud: your data returns from your own iCloud when you reinstall Fridge Pick or open it on a new iPhone with the same Apple Account. On Android, which is coming soon, Google’s built-in Auto Backup will save everything the app stores on the phone to your Google account and restore it after a reinstall or when you set up a new phone, as long as backup is switched on in your phone’s settings. That includes your dishes (likes, hides, cooking history and dishes you added), your fridge, allergy, kitchen, units and excluded-ingredient settings, your week plan and shopping list, your swipe deck, and whether you finished the first setup. I don’t collect any data. Your data is backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access it.</p>"
  },
  {
   "id": "faq-tour",
