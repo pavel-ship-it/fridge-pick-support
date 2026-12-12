@@ -62,22 +62,22 @@
  {
   "id": "faq-sync",
   "q": "Does Fridge Pick sync across my Apple devices (iCloud)?",
-  "a": "<p>Yes. If you are signed in to the same Apple Account with iCloud on your iPhone and iPad, your settings and personal data sync between them through your own private iCloud: the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, the dishes you liked, hid or cooked and when, and the dishes you added. Open <span class=\"ui\">Settings → iCloud Sync</span> to see the status. If you are not signed in to iCloud, nothing is synced and the app works as before. Fridge Pick has no accounts and no servers, and I can’t access your data. iCloud sync is new in version 1.2. Versions before 1.2 do not sync, so your data stays on the device where you entered it.</p>"
+  "a": "<p>Yes. If you are signed in to the same Apple Account with iCloud on your iPhone and iPad, your settings and personal data sync between them through your own private iCloud: the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, the dishes you liked, hid or cooked and when, and the dishes you added. Open <span class=\"ui\">Settings → iCloud Sync</span> to see the status. If you are not signed in to iCloud, nothing is synced and the app works as before. Fridge Pick has no accounts and no servers, and I can’t access your data.</p>"
  },
  {
   "id": "faq-backup",
   "q": "Will my settings come back after I reinstall the app or get a new phone?",
-  "a": "<p>On iPhone, yes, if you are signed in to iCloud: your settings and personal data return from your own iCloud when you reinstall Fridge Pick or open it on a new iPhone with the same Apple Account. On Android, which is coming soon, Google’s built-in Auto Backup will save the app’s data to your Google account and restore it after a reinstall or when you set up a new phone, as long as backup is switched on in your phone’s settings. I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them. On iPhone, restoring from iCloud needs version 1.2 or later. On Android, Auto Backup is set up from version 1.2.</p>"
+  "a": "<p>On iPhone, yes, if you are signed in to iCloud: your settings and personal data return from your own iCloud when you reinstall Fridge Pick or open it on a new iPhone with the same Apple Account. On Android, which is coming soon, Google’s built-in Auto Backup will save the app’s data to your Google account and restore it after a reinstall or when you set up a new phone, as long as backup is switched on in your phone’s settings. I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.</p>"
  },
  {
   "id": "faq-tour",
   "q": "How do I see the quick tour or the setup again?",
-  "a": "<p>Open <span class=\"ui long\">Settings → Show tutorial again</span> to replay the quick tour of the main screens. To answer the setup questions again, use <span class=\"ui long\">Settings → Run setup again</span>; it starts from your saved answers and has no tour question. The quick tour and Show tutorial again are new in version 1.2. Run setup again is also available in earlier versions.</p>"
+  "a": "<p>Open <span class=\"ui long\">Settings → Show tutorial again</span> to replay the quick tour of the main screens. To answer the setup questions again, use <span class=\"ui long\">Settings → Run setup again</span>; it starts from your saved answers and has no tour question.</p>"
  },
  {
   "id": "faq-rate",
   "q": "Why does the app sometimes ask me to rate it?",
-  "a": "<p>After you have cooked a few dishes, Fridge Pick may occasionally show the standard rating prompt from Apple (or Google on Android). It is optional, you can ignore it, and it is never shown in your first session. The rating prompt is handled by the system, and Fridge Pick receives no data from it. The rating prompt is new in version 1.2.</p>"
+  "a": "<p>After you have cooked a few dishes, Fridge Pick may occasionally show the standard rating prompt from Apple (or Google on Android). It is optional, you can ignore it, and it is never shown in your first session. The rating prompt is handled by the system, and Fridge Pick receives no data from it.</p>"
  },
  {
   "id": "faq-delete",
