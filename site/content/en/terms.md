@@ -6,7 +6,7 @@ lang: en
 
 # Terms of Use
 
-**Fridge Pick** (iOS and Android)
+**Fridge Pick** (iOS; Android version coming soon)
 Effective date: 27 October 2026
 
 These terms apply to your use of the Fridge Pick app, developed by Pavel Yakimenko ("I", "me"). By installing or using the app, you agree to them. If you do not agree, please do not use the app.

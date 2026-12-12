@@ -6,7 +6,7 @@ lang: en
 
 # Privacy Policy
 
-**Fridge Pick** (iOS and Android)
+**Fridge Pick** (iOS; Android version coming soon)
 Effective date: 27 October 2026
 
 Fridge Pick is developed by Pavel Yakimenko ("I", "me"). This policy explains what happens to your information when you use the app.
