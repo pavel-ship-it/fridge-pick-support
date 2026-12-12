@@ -13,7 +13,7 @@ Fridge Pick is developed by Pavel Yakimenko ("I", "me"). This policy explains wh
 
 ### Summary
 
-I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.
+I don’t collect any data. Your data is backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access it.
 
 Fridge Pick has no accounts, no analytics, no ads and no tracking, and no server of its own. The app makes no network requests of its own and works fully offline. Everything you enter is stored on your device. It is never sent to me or to anyone else, and I have no access to it.
 
@@ -25,8 +25,8 @@ Your allergy settings are used only on your device to mark and optionally hide d
 
 ### Backup and sync (iCloud and Google)
 
-- **iPhone and iPad.** If you are signed in to iCloud, Fridge Pick keeps your settings and personal data in your own private iCloud so they appear on your other Apple devices and come back after a reinstall. This covers the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, which dishes you liked, hid or cooked and when, and the dishes you added. It uses Apple's iCloud key-value storage, which belongs to your Apple Account. I run no server for it and cannot access it. Apple handles iCloud data under Apple's privacy policy. If you are not signed in to iCloud, nothing is synced and the app works as before. Settings → iCloud Sync shows the status.
-- **Android** (coming soon). Google's built-in Auto Backup may save the app's data to your Google account, as part of your Google backup, so it can be restored after a reinstall or on a new phone. It is controlled in your phone's backup settings and handled by Google under Google's privacy policy. I cannot access it.
+- **iPhone and iPad.** If you are signed in to iCloud, Fridge Pick keeps your data in your own private iCloud so it appears on your other Apple devices and comes back after a reinstall. This covers the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan and shopping list checkmarks, which dishes you liked, hid or cooked and when, the dishes you added, and your swipe deck picks. It uses Apple's iCloud key-value storage, which belongs to your Apple Account. I run no server for it and cannot access it. Apple handles iCloud data under Apple's privacy policy. If you are not signed in to iCloud, nothing is synced and the app works as before. Settings → iCloud Sync shows the status.
+- **Android** (coming soon). Google's built-in Auto Backup may save everything the app stores on the phone to your Google account, as part of your Google backup, so it can be restored after a reinstall or on a new phone. This includes your dishes (likes, hides, cooking history and dishes you added), your fridge, allergy, kitchen, units and excluded-ingredient settings, your week plan and shopping list, your swipe deck, and whether you finished the first setup. It is controlled in your phone's backup settings and handled by Google under Google's privacy policy. I cannot access it.
 
 ### What the app does not do
 
