@@ -47,7 +47,7 @@ URLS = {
 }
 
 PAGES = {
-    'home': dict(title='Fridge Pick: Quick Meal Ideas from What’s in Your Fridge (iPhone & Android)',
+    'home': dict(title='Fridge Pick: Quick Meal Ideas from What’s in Your Fridge (iPhone; Android coming soon)',
                  og_title='Fridge Pick: Quick Meal Ideas',
                  description='Tick what’s in your fridge and Home shows what you can cook right now. Quick recipes (15 min or less), a cookbook, I’m hungry suggestions, a week plan and a shopping list. Metric or imperial units. Offline, no account.'),
     'manual': dict(title='Fridge Pick User Manual: How to Use Every Feature', crumb='User manual',
@@ -57,7 +57,7 @@ PAGES = {
     'privacy': dict(title='Privacy Policy – Fridge Pick', crumb='Privacy Policy',
                     description='Fridge Pick collects no personal data. It works fully offline, has no accounts, analytics or ads, and keeps everything you enter on your device.'),
     'terms': dict(title='Terms of Use – Fridge Pick', crumb='Terms of Use',
-                  description='Terms of use for the Fridge Pick app for iPhone and Android: license, reference-only recipe and nutrition content, allergen disclaimer and photo licenses.'),
+                  description='Terms of use for the Fridge Pick app for iPhone (Android version coming soon): license, reference-only recipe and nutrition content, allergen disclaimer and photo licenses.'),
     'credits': dict(title='Photo Credits – Fridge Pick', crumb='Photo Credits',
                     description='Authors and licenses of the dish photos used in Fridge Pick, from Wikimedia Commons (Creative Commons) and Unsplash, plus an earlier Pexels photo.'),
 }
@@ -340,7 +340,7 @@ def home_ld(page):
         '@type': 'MobileApplication', '@id': abs_(page['url'] + '#app'),
         'name': 'Fridge Pick: Quick Meal Ideas', 'alternateName': 'Fridge Pick',
         'description': page['description'], 'url': abs_(page['url']),
-        'operatingSystem': 'iOS, Android', 'applicationCategory': 'LifestyleApplication',
+        'operatingSystem': 'iOS', 'applicationCategory': 'LifestyleApplication',
         'applicationSubCategory': 'Food & Drink', 'softwareVersion': '1.0.0',
         'image': abs_('/assets/img/icon-512.jpg'),
         'screenshot': [abs_(f'/assets/img/{n}-720.webp') for n in ('01_home', '08_cookbook', '02_recipe', '03_im_hungry', '05_week_plan', '06_shopping_list', '07_my_fridge', '09_settings_units')],

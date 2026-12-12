@@ -7,7 +7,7 @@
  {
   "id": "faq-offline",
   "q": "Does Fridge Pick work offline?",
-  "a": "<p>Yes. All dishes, recipes and photos are built into the app, and it never connects to the internet. You only need a connection to install or update it from the App Store or Google Play.</p>"
+  "a": "<p>Yes. All dishes, recipes and photos are built into the app, and it never connects to the internet. You only need a connection to install or update it from the App Store. The Android version is coming soon.</p>"
  },
  {
   "id": "faq-missing-dishes",
@@ -67,7 +67,7 @@
  {
   "id": "faq-delete",
   "q": "How do I delete my data?",
-  "a": "<p>You can clear parts of it in the app: <span class=\"ui\">Clear all</span> in My fridge, <span class=\"ui\">Clear week</span> in the week plan, <span class=\"ui\">Reset</span> in the shopping list. To delete everything at once, uninstall the app. On Android you can also use Settings → Apps → Fridge Pick → Storage → Clear storage.</p>"
+  "a": "<p>You can clear parts of it in the app: <span class=\"ui\">Clear all</span> in My fridge, <span class=\"ui\">Clear week</span> in the week plan, <span class=\"ui\">Reset</span> in the shopping list. To delete everything at once, uninstall the app.</p>"
  },
  {
   "id": "faq-photos",
