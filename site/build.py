@@ -5,7 +5,7 @@ Edit the sources in site/ (templates/, content/, assets/, config.json) and run:
     python3 site/build.py
 Needs: jinja2, markdown  (pip install jinja2 markdown)
 """
-import json, os, re, shutil, hashlib, html
+import json, os, re, shutil, hashlib, html, glob, datetime
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 import markdown
@@ -30,8 +30,8 @@ T = dict(
     locale='en_US',
     skip='Skip to content', nav_label='Main', footer_nav='Site',
     crumbs_label='Breadcrumb', nav_home='Home', nav_features='Features', nav_manual='Manual',
-    nav_support='Support', nav_privacy='Privacy Policy', nav_terms='Terms of Use', nav_credits='Photo Credits',
-    home='/', manual='/manual/', support='/support', privacy='/privacy', terms='/terms', credits='/credits',
+    nav_support='Support', nav_privacy='Privacy Policy', nav_terms='Terms of Use', nav_credits='Photo Credits', nav_articles='Articles',
+    home='/', manual='/manual/', support='/support', privacy='/privacy', terms='/terms', credits='/credits', articles='/articles/',
     footer_tagline='Quick meal ideas from what’s in your fridge. Works offline, no account needed.',
     footer_contact='Questions or ideas?',
     og_alt='Fridge Pick: What can I cook right now? quick dishes from what’s in your fridge',
@@ -79,14 +79,119 @@ def out_path(url):
     return os.path.join(OUT, p + '.html')
 
 
-def md_page(key):
-    src = open(os.path.join(HERE, 'content', 'en', key + '.md'), encoding='utf-8').read()
-    src = re.sub(r'^---\n.*?\n---\n', '', src, flags=re.S)
+FRONT_MATTER = re.compile(r'\A---\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)', re.S)
+
+
+def split_front_matter(src, path):
+    """Returns (meta dict, body). Files without front matter get ({}, src).
+
+    Supports the flat key: value subset of YAML used by this site (optionally quoted values,
+    # comment lines). Anything else in the block is a build error.
+    """
+    m = FRONT_MATTER.match(src)
+    if not m:
+        if src.startswith('---'):
+            raise SystemExit(f'{path}: front matter starts with --- but has no closing ---')
+        return {}, src
+    meta = {}
+    for n, line in enumerate(m.group(1).splitlines(), 2):
+        if not line.strip() or line.lstrip().startswith('#'):
+            continue
+        kv = re.match(r'^([A-Za-z_][A-Za-z0-9_-]*):(?:[ \t]+(.*))?$', line)
+        if not kv:
+            raise SystemExit(f'{path}:{n}: cannot parse front matter line {line!r} (expected "key: value")')
+        key, val = kv.group(1), (kv.group(2) or '').strip()
+        if len(val) >= 2 and val[0] == val[-1] and val[0] in '\'"':
+            val = val[1:-1]
+        if key in meta:
+            raise SystemExit(f'{path}:{n}: duplicate front matter key {key!r}')
+        meta[key] = val
+    return meta, src[m.end():]
+
+
+def render_md(src):
     src = re.sub(r"\{\{\s*'([^']+)'\s*\|\s*relative_url\s*\}\}", lambda m: rel(m.group(1)), src)
     body = markdown.markdown(src, extensions=['tables', 'sane_lists'])
     body = body.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
     body = body.replace('<a href="http', '<a rel="noopener" href="http')
-    return f'<article class="wrap narrow doc">\n{body}\n</article>'
+    return body
+
+
+def md_page(key):
+    path = os.path.join(HERE, 'content', 'en', key + '.md')
+    _, src = split_front_matter(open(path, encoding='utf-8').read(), os.path.relpath(path, ROOT))
+    return f'<article class="wrap narrow doc">\n{render_md(src)}\n</article>'
+
+
+ARTICLES_DIR = os.path.join(HERE, 'content', 'en', 'articles')
+SLUG_RE = re.compile(r'\A[a-z0-9]+(?:-[a-z0-9]+)*\Z')
+DATE_RE = re.compile(r'\A\d{4}-\d{2}-\d{2}\Z')
+ARTICLE_KEYS = {'title', 'description', 'date', 'updated', 'image'}
+
+
+def check_date(path, key, val):
+    if not DATE_RE.match(val):
+        raise SystemExit(f'{path}: front matter {key} must be YYYY-MM-DD, got {val!r}')
+    try:
+        datetime.date.fromisoformat(val)
+    except ValueError:
+        raise SystemExit(f'{path}: front matter {key} is not a real date: {val!r}')
+    return val
+
+
+def load_articles():
+    """Reads site/content/en/articles/<slug>.md. Newest first (by date); undated articles last, by slug."""
+    articles = []
+    for path in sorted(glob.glob(os.path.join(ARTICLES_DIR, '*.md'))):
+        relp = os.path.relpath(path, ROOT)
+        slug = os.path.basename(path)[:-3]
+        if not SLUG_RE.match(slug):
+            raise SystemExit(f'{relp}: article file name must be a slug of lowercase letters, digits and hyphens')
+        meta, src = split_front_matter(open(path, encoding='utf-8').read(), relp)
+        missing = [k for k in ('title', 'description') if not meta.get(k, '').strip()]
+        if missing:
+            raise SystemExit(f'{relp}: missing required front matter: {", ".join(missing)} '
+                             '(each article needs title and description between --- lines at the top)')
+        unknown = sorted(set(meta) - ARTICLE_KEYS)
+        if unknown:
+            print(f'warning: {relp}: ignoring unknown front matter: {", ".join(unknown)}')
+        for k in ('date', 'updated'):
+            if meta.get(k):
+                check_date(relp, k, meta[k])
+        image = meta.get('image') or None
+        if image and not (image.startswith('/') or image.startswith('https://')):
+            raise SystemExit(f'{relp}: front matter image must be a site path starting with / or an https:// URL')
+        body = render_md(src)
+        # The page adds the title as <h1>; drop a leading Markdown "# Title" so it is not repeated.
+        body = re.sub(r'\A\s*<h1[^>]*>.*?</h1>\s*', '', body, count=1, flags=re.S)
+        articles.append(dict(slug=slug, url=f'/articles/{slug}/', title=meta['title'].strip(),
+                             description=meta['description'].strip(), date=meta.get('date') or None,
+                             updated=meta.get('updated') or None, image=image, body=body))
+    dated = sorted([a for a in articles if a['date']], key=lambda a: (a['date'], a['slug']), reverse=True)
+    undated = [a for a in articles if not a['date']]
+    return dated + undated
+
+
+def image_url(image):
+    if not image:
+        return abs_('/assets/img/og-en.jpg')
+    return image if image.startswith('https://') else abs_(image)
+
+
+def article_ld(a):
+    obj = {
+        '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'],
+        'description': a['description'], 'inLanguage': 'en', 'url': abs_(a['url']),
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': abs_(a['url'])},
+        'image': image_url(a['image']),
+        'author': {'@type': 'Person', 'name': 'Pavel Yakimenko'},
+        'publisher': {'@type': 'Person', 'name': 'Pavel Yakimenko'},
+        'about': {'@id': abs_(T['home'] + '#app')},
+    }
+    if a['date']:
+        obj['datePublished'] = a['date']
+    obj['dateModified'] = a['updated'] or a['date'] or CFG['lastmod']
+    return obj
 
 
 def check_en(path, text):
@@ -106,7 +211,8 @@ def main():
                   os.path.join('assets', 'img', 'icon-512.jpg'),
                   os.path.join('assets', 'img', 'og-en.jpg'))
     ])
-    env.globals.update(rel=rel, abs=abs_, stores=STORES,
+    articles = load_articles()
+    env.globals.update(rel=rel, abs=abs_, stores=STORES, has_articles=bool(articles),
                        css_version=hashlib.md5(css).hexdigest()[:8],
                        icon_version=hashlib.md5(icon_bits).hexdigest()[:8])
 
@@ -119,6 +225,13 @@ def main():
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
 
     sitemap = []
+
+    def write_page(env, page, body, url):
+        html_out = env.get_template('base.html').render(body=Markup(body), lang='en', t=T, page=page)
+        check_en(url, html_out)
+        p = out_path(url)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, 'w', encoding='utf-8').write(html_out)
     faq = json.load(open(os.path.join(HERE, 'content', 'en', 'faq.json'), encoding='utf-8'))
     for key, meta in PAGES.items():
         url = URLS[key]
@@ -155,6 +268,37 @@ def main():
         open(p, 'w', encoding='utf-8').write(html_out)
         sitemap.append(key)
 
+    # articles: /articles/ index + /articles/<slug>/ (only when there is at least one article)
+    sitemap_extra = []
+    if articles:
+        url = T['articles']
+        newest = max(a['updated'] or a['date'] or '' for a in articles) or CFG['lastmod']
+        page = dict(title='Articles – Fridge Pick',
+                    description='Articles about Fridge Pick: tips and ideas for cooking quick meals from what is in your fridge.',
+                    url=url, kind='articles', jsonld=[],
+                    crumbs=[(T['nav_home'], T['home']), (T['nav_articles'], url)])
+        page['jsonld'].append(ld({
+            '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+            'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': abs_(u)}
+                                for i, (n, u) in enumerate(page['crumbs'])]}))
+        body = env.get_template('articles_index.html').render(lang='en', t=T, page=page, articles=articles)
+        write_page(env, page, body, url)
+        sitemap_extra.append((url, newest, '0.6'))
+        for a in articles:
+            page = dict(title=f"{a['title']} – Fridge Pick", og_title=a['title'], description=a['description'],
+                        url=a['url'], kind='article', og_type='article', jsonld=[], article=a,
+                        crumbs=[(T['nav_home'], T['home']), (T['nav_articles'], T['articles']), (a['title'], a['url'])])
+            if a['image']:
+                page['og_image'] = image_url(a['image'])
+            page['jsonld'].append(ld({
+                '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+                'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': abs_(u)}
+                                    for i, (n, u) in enumerate(page['crumbs'])]}))
+            page['jsonld'].append(ld(article_ld(a)))
+            body = env.get_template('article.html').render(lang='en', t=T, page=page, a=a)
+            write_page(env, page, body, a['url'])
+            sitemap_extra.append((a['url'], a['updated'] or a['date'] or CFG['lastmod'], '0.7'))
+
     # 404 (noindex)
     page = dict(title='Page not found – Fridge Pick', description='This page does not exist. Go to the Fridge Pick home page, manual or support.',
                 url='/404', kind='404', jsonld=[], robots='noindex')
@@ -166,15 +310,15 @@ def main():
     prio = {'home': '1.0', 'manual': '0.9', 'support': '0.8', 'privacy': '0.4', 'terms': '0.3', 'credits': '0.3'}
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for key in sitemap:
-        u = URLS[key]
-        lines += ['  <url>', f'    <loc>{abs_(u)}</loc>', f'    <lastmod>{CFG["lastmod"]}</lastmod>',
-                  f'    <priority>{prio[key]}</priority>', '  </url>']
+    entries = [(URLS[key], CFG['lastmod'], prio[key]) for key in sitemap] + sitemap_extra
+    for u, lastmod, pr in entries:
+        lines += ['  <url>', f'    <loc>{abs_(u)}</loc>', f'    <lastmod>{lastmod}</lastmod>',
+                  f'    <priority>{pr}</priority>', '  </url>']
     lines.append('</urlset>')
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('\n'.join(lines) + '\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(
         f'User-agent: *\nAllow: /\n\nSitemap: {abs_("/sitemap.xml")}\n')
-    print('built', len(sitemap), 'pages + 404 into', OUT)
+    print('built', len(sitemap) + len(sitemap_extra), 'pages + 404 into', OUT, f'({len(articles)} articles)')
 
 
 def home_ld(page):

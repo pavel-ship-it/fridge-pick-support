@@ -1,0 +1,11 @@
+<article class="wrap narrow doc article">
+<h1>{{ a.title }}</h1>
+{%- if a.date or (a.updated and a.updated != a.date) %}
+<p class="article-meta">
+{%- if a.date %} <time datetime="{{ a.date }}">{{ a.date }}</time>{% endif %}
+{%- if a.updated and a.updated != a.date %}{% if a.date %} · {% endif %}Updated <time datetime="{{ a.updated }}">{{ a.updated }}</time>{% endif %}
+</p>
+{%- endif %}
+{{ a.body|safe }}
+<p class="article-back"><a href="{{ rel(t.articles) }}">← All articles</a></p>
+</article>

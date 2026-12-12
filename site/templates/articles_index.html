@@ -1,0 +1,15 @@
+<div class="wrap narrow doc articles-index">
+<h1>Articles</h1>
+<p class="lead">Tips and ideas for cooking quick meals with Fridge Pick.</p>
+<ul class="article-list">
+{%- for a in articles %}
+  <li>
+    <h2><a href="{{ rel(a.url) }}">{{ a.title }}</a></h2>
+    {%- if a.date %}
+    <p class="article-meta"><time datetime="{{ a.date }}">{{ a.date }}</time></p>
+    {%- endif %}
+    <p>{{ a.description }}</p>
+  </li>
+{%- endfor %}
+</ul>
+</div>

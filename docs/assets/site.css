@@ -115,3 +115,8 @@ th{background:var(--mint-50)}
 @media (max-width:600px){body{font-size:16px}.side-shot{float:none;width:62%;max-width:240px;margin:0 auto 18px}.footer-grid{grid-template-columns:1fr}.main-nav a{padding:5px 8px;font-size:.92rem}.header-row{padding-top:6px;padding-bottom:6px}.hero{padding-top:24px}.band,.contact{padding-left:18px;padding-right:18px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-header,.site-footer,.toc{display:none}}
+.article-meta{color:var(--muted);font-size:.92rem;margin:.2em 0 1em}
+.article-back{margin-top:2em}
+.article-list{list-style:none;padding:0}
+.article-list li{border-top:1px solid var(--line);padding:1em 0}
+.article-list h2{border:0;margin:.1em 0 .2em;padding:0;font-size:1.25rem}
