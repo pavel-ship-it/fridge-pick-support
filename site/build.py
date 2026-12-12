@@ -51,15 +51,15 @@ PAGES = {
                  og_title='Fridge Pick: Quick Meal Ideas',
                  description='Tick what’s in your fridge and Home shows what you can cook right now. Quick recipes (15 min or less), a cookbook, I’m hungry suggestions, a week plan and a shopping list. Metric or imperial units. Offline, no account.'),
     'manual': dict(title='Fridge Pick User Manual: How to Use Every Feature', crumb='User manual',
-                   description='Step-by-step guide to Fridge Pick: Home, the Cookbook, My fridge and individual fruits, Seasonal, units, dish pages, sharing recipe cards, I’m hungry, week plan, shopping list and FAQ.'),
+                   description='Step-by-step guide to Fridge Pick: first setup, the quick tour, Home, the Cookbook, My fridge and individual fruits, Seasonal, units, dish pages, sharing recipe cards, I’m hungry, week plan, shopping list, kitchen, iCloud sync and backup, and FAQ.'),
     'support': dict(title='Support – Fridge Pick', crumb='Support',
                     description='Get help with Fridge Pick: contact the developer, report a bug, and read answers about your data, offline use, allergen labels and dish photos.'),
     'privacy': dict(title='Privacy Policy – Fridge Pick', crumb='Privacy Policy',
-                    description='Fridge Pick collects no personal data. It works fully offline, has no accounts, analytics or ads, and keeps everything you enter on your device.'),
+                    description='Fridge Pick collects no data. It works fully offline and has no accounts, analytics or ads. Your settings can be backed up only to your own iCloud or Google account, and I can’t access them.'),
     'terms': dict(title='Terms of Use – Fridge Pick', crumb='Terms of Use',
                   description='Terms of use for the Fridge Pick app for iPhone (Android version coming soon): license, reference-only recipe and nutrition content, allergen disclaimer and photo licenses.'),
     'credits': dict(title='Photo Credits – Fridge Pick', crumb='Photo Credits',
-                    description='Authors and licenses of the dish photos used in Fridge Pick, from Wikimedia Commons (Creative Commons) and Unsplash, plus an earlier Pexels photo.'),
+                    description='Authors and licenses of the dish photos used in Fridge Pick, from Wikimedia Commons (Creative Commons), Unsplash and Pexels, including photos used in earlier app versions.'),
 }
 
 
@@ -332,8 +332,10 @@ def home_ld(page):
         'Week plan for the next 7 days with Fill week and replacement suggestions',
         'Shopping list built from your week plan, shareable as text',
         'Share any recipe as an image card',
-        'Allergy filters (11 common allergens) and excluded ingredients',
-        'Recipes adapt to your kitchen appliances',
+        'Allergy filters (12 common allergens) and excluded ingredients',
+        'Recipes adapt to your kitchen appliances, including an air fryer and a multicooker',
+        'A friendly first setup and an optional quick tour of seven tips',
+        'Settings and personal data sync across your Apple devices through your own iCloud',
         'Favorites, your own dishes, works fully offline with no account',
     ]
     app = {

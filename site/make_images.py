@@ -21,3 +21,10 @@ icon.resize((180, 180), Image.LANCZOS).save(f'{OUT}/../../apple-touch-icon.png',
 icon.resize((32, 32), Image.LANCZOS).save(f'{OUT}/../../favicon.png', optimize=True)
 icon.resize((48, 48), Image.LANCZOS).save(f'{OUT}/../../favicon.ico', sizes=[(16, 16), (32, 32), (48, 48)])
 Image.open(f'{S}/play/feature_graphic_en.png').convert('RGB').save(f'{OUT}/og-en.jpg', 'JPEG', quality=85, optimize=True, progressive=True)
+
+# 1.2.0 store screenshots (App Store iPhone 6.9", EN) used for the setup, kitchen and tour figures
+S120 = '/workspace/store-shots-1.2.0/ios/iphone-6.9/en'
+for src, name in (('02_setup', '10_setup'), ('03_kitchen', '11_kitchen'), ('08_tour', '12_tour')):
+    im = Image.open(f'{S120}/{src}.png').convert('RGB')
+    for w in (360, 720):
+        im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(f'{OUT}/{name}-{w}.webp', 'WEBP', quality=80, method=6)

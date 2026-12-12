@@ -120,3 +120,5 @@ th{background:var(--mint-50)}
 .article-list{list-style:none;padding:0}
 .article-list li{border-top:1px solid var(--line);padding:1em 0}
 .article-list h2{border:0;margin:.1em 0 .2em;padding:0;font-size:1.25rem}
+.marketing img{filter:none;border-radius:18px;box-shadow:var(--shadow)}
+.ui.long{white-space:normal}

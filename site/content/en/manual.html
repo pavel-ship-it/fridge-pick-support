@@ -9,6 +9,8 @@
   <h2 id="toc-h">Contents</h2>
   <ol>
     <li><a href="#getting-started">Getting started</a></li>
+    <li><a href="#first-setup">First setup</a></li>
+    <li><a href="#tour">The quick tour</a></li>
     <li><a href="#home">Home</a></li>
     <li><a href="#cookbook">Cookbook and dish cards</a></li>
     <li><a href="#filters">Filters</a></li>
@@ -24,7 +26,7 @@
     <li><a href="#units">Settings: Units</a></li>
     <li><a href="#allergies">Settings: Allergies</a></li>
     <li><a href="#excluded">Settings: Excluded ingredients</a></li>
-    <li><a href="#privacy-data">Your data and offline use</a></li>
+    <li><a href="#privacy-data">Your data, sync and backup</a></li>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#help">Still need help?</a></li>
   </ol>
@@ -33,15 +35,46 @@
 
 <h2 id="getting-started">1. Getting started</h2>
 <p>Install Fridge Pick from the App Store and open it. The Android version is coming soon. There is nothing to sign up for, and the app works without an internet connection.</p>
-<ol class="how">
-  <li>On first launch you see <span class="ui">Welcome</span>. The first step asks <span class="ui">Any food allergies?</span> Tap every allergen you avoid, or tap <span class="ui">None</span>, then <span class="ui">Next</span>. <span class="ui">Skip</span> leaves that step as it is.</li>
-  <li>The next step is <span class="ui">Your kitchen &amp; tastes</span>. You can change appliances later in <span class="ui">Settings → Kitchen</span>.</li>
-  <li>The last step is <span class="ui">What’s in your fridge?</span> Tick what you have, then tap <span class="ui">Start cooking</span>. <span class="ui">Skip</span> keeps going without saving that step.</li>
-</ol>
-<p>You land on <span class="ui">Home</span>, which suggests what to cook from what’s at home. A good next step, if you skipped the fridge, is to open <a href="#my-fridge">Fridge</a> and tick what you have. You can change allergies, the kitchen and the fridge any time in <span class="ui">Settings</span>.</p>
-<p>A glass tab bar floats along the bottom, the same on every iPhone. The screen shows through the blurred bar. The tabs are <span class="ui">Home</span>, <span class="ui">Cookbook</span>, <span class="ui">Fridge</span> and <span class="ui">Plan</span>. <span class="ui">Fridge</span> opens My fridge. <span class="ui">Plan</span> opens the week plan. On Home, a list button opens the Cookbook and a gear opens <span class="ui">Settings</span>. The round <span class="ui">I’m hungry</span> button floats on the Cookbook, above the tab bar.</p>
+<p>The first time you open it, a short <a href="#first-setup">setup</a> asks about your allergies, your kitchen, ingredients you don’t like and what’s in your fridge. At the end it offers a <a href="#tour">quick tour</a> of the app. You can change every answer later in <span class="ui">Settings</span>.</p>
+<p>You land on <span class="ui">Home</span>, which suggests what to cook from what’s at home. A good next step, if you skipped the fridge, is to open <a href="#my-fridge">Fridge</a> and tick what you have.</p>
+<p>A glass tab bar floats along the bottom, the same on every iPhone. The screen shows through the blurred bar. The tabs are <span class="ui">Home</span>, <span class="ui">Cookbook</span>, <span class="ui">Fridge</span> and <span class="ui">Plan</span>. <span class="ui">Fridge</span> opens My fridge. <span class="ui">Plan</span> opens the week plan. The Cookbook is a tab of its own, and the <span class="ui">Whole cookbook</span> link on Home takes you there too. A gear on Home and on the Cookbook opens <span class="ui">Settings</span>. The round <span class="ui">I’m hungry</span> button floats on the Cookbook, above the tab bar.</p>
 
-<h2 id="home">2. Home</h2>
+<h2 id="first-setup">2. First setup</h2>
+{{ shot('10_setup', 'First setup: a large greeting, Hi! Let’s set the app up for you, and the question Do you have any allergies? with allergen chips', 'First setup', cls='side-shot marketing', h_ratio=2868/1320) }}
+<p>The first time you open Fridge Pick you see a large greeting, <span class="ui long">Hi! Let’s set the app up for you</span>, and then one big question at a time. It takes about a minute. A line at the top, such as <span class="ui">Step 1 of 3 · Allergies</span>, shows where you are.</p>
+<ol class="how">
+  <li><strong>Allergies.</strong> <span class="ui long">Do you have any allergies?</span> Tap every allergen you avoid, or <span class="ui">None</span>. <span class="ui long">Hide dishes with my allergens</span> is on by default. Dishes with your allergens get a warning and stay out of your week plan and shopping list.</li>
+  <li><strong>Preferences.</strong> <span class="ui long">What kitchen equipment do you have?</span> Tap the appliances you have: stove (hob), oven, air fryer, steam cooker, microwave, toaster, blender or multicooker. Setup starts with the stove and oven switched on. When the steam cooker or the air fryer is on, a switch lets you prefer it over the oven or stove. Then pick your diet (<span class="ui">Everything</span>, <span class="ui">Pescatarian</span> or <span class="ui">Vegetarian</span>) and answer <span class="ui long">Any ingredients you don’t like?</span> by tapping chips or typing your own. These are tastes, not allergies.</li>
+  <li><strong>Your fridge.</strong> <span class="ui">What’s in your fridge?</span> Tick what you have at home. Salt, pepper, oil and water are already on.</li>
+</ol>
+<p>Tap <span class="ui">Next</span> to move on, <span class="ui">Back</span> to go back, and <span class="ui">Finish</span> on the last step. <span class="ui">Skip</span> at the top of a step moves on and keeps what was saved before, which are the defaults on a fresh install. Setup counts as done once you finish or skip the last step; if you close the app halfway, it is shown again the next time you open it.</p>
+<p>After <span class="ui">Finish</span>, the last screen says <span class="ui long">All set! Want a quick tour of what the app can do?</span> with <span class="ui">Show</span> and <span class="ui">Later</span>. See <a href="#tour">The quick tour</a>.</p>
+<p>To go through setup again, open <span class="ui long">Settings → Run setup again</span>. It starts from your saved answers, ends with <span class="ui">Done</span> and has no tour question. If you used Fridge Pick before this setup existed and already saved your allergies, you are not shown setup.</p>
+<div class="clear"></div>
+
+<h2 id="tour">3. The quick tour</h2>
+{{ shot('12_tour', 'The quick tour: the screen is dimmed and a Four tabs tip with Skip and Next buttons points at the tab bar', 'The quick tour', cls='side-shot marketing', h_ratio=2868/1320) }}
+<p>The tour dims the screen and highlights the real buttons, one tip at a time. Each tip has a short text, a counter such as <span class="ui">4 of 7</span>, <span class="ui">Next</span> and <span class="ui">Skip</span>. The last tip has <span class="ui">Done</span>.</p>
+<p>You can start the tour in three ways:</p>
+<ul>
+  <li>At the end of first setup, tap <span class="ui">Show</span>. <span class="ui">Later</span> skips it.</li>
+  <li>If you already used Fridge Pick, you are offered the tour once, in a dialog called <span class="ui">Quick tour</span> with <span class="ui">Later</span> and <span class="ui">Show</span>.</li>
+  <li>Any time, in <span class="ui long">Settings → Show tutorial again</span> (“A short tour of the main screens”).</li>
+</ul>
+<p>The seven tips:</p>
+<ol class="how">
+  <li><span class="ui">Your dish for right now</span>: the dish card on Home. The app picks a dish for this moment, using the time of day, the season and what is in your fridge.</li>
+  <li><span class="ui">Not feeling it?</span> Tap <span class="ui">Other</span> to get another dish. More ideas are right below.</li>
+  <li><span class="ui">Open the recipe</span>: <span class="ui">Cook this</span> opens the recipe with ingredients, steps and a shopping list. Tapping the card does the same.</li>
+  <li><span class="ui">Four tabs</span>: the tab bar. Home: picks for now. Cookbook: every recipe. Fridge: what you have. Plan: your week.</li>
+  <li><span class="ui">The cookbook</span>: the Cookbook tab. Every dish in one place. Filters help you choose fast, and a long press on a card likes or hides it.</li>
+  <li><span class="ui">Fill the week</span>: on the Plan tab, one tap adds a dish to every day. Tap again to add the next one.</li>
+  <li><span class="ui">Share a recipe</span>: on a dish page, send a recipe to a friend as a picture card and as text.</li>
+</ol>
+<p>If a button is not on screen, that tip is skipped.</p>
+<div class="clear"></div>
+
+<h2 id="home">4. Home</h2>
 {{ shot('01_home', 'Home: a hero dish card with an In season line, fridge chips, and a glass tab bar for Home, Cookbook, Fridge and Plan', 'Home', cls='side-shot') }}
 <p><span class="ui">Home</span> is the screen the app opens on. The title is Fridge Pick. It answers what you can cook from what’s at home. It is not the full list; that is the <a href="#cookbook">Cookbook</a>.</p>
 <p>Outlined chips along the top narrow the picks. They combine.</p>
@@ -57,18 +90,18 @@
   <li>05:00–10:59: <span class="ui">Good morning · breakfast</span>.</li>
   <li>11:00–15:59: <span class="ui">Good afternoon · lunch</span>.</li>
   <li>16:00–21:59: <span class="ui">Good evening · dinner</span>.</li>
-  <li>Otherwise: <span class="ui">Good night · a light snack</span>.</li>
+  <li>Otherwise: <span class="ui long">Good night · a light snack</span>.</li>
 </ul>
-<p>One large card is the pick: the photo, the name, and a short line. A green <span class="ui">Can make now</span> badge sits on the photo when the fridge covers the dish. The line under the name is the time, or <span class="ui">From what you have</span> when you can make it. When the season is why this dish is ahead of the next one, that line reads <span class="ui">In season</span> instead. If the dish accepts any of several fruits and you have one, the line names it, for example <span class="ui">With banana from the fridge</span>.</p>
+<p>One large card is the pick: the photo, the name, and a short line. A green <span class="ui">Can make now</span> badge sits on the photo when the fridge covers the dish. The line under the name is the time, or <span class="ui">From what you have</span> when you can make it. When the season is why this dish is ahead of the next one, that line reads <span class="ui">In season</span> instead. If the dish accepts any of several fruits and you have one, the line names it, for example <span class="ui long">With banana from the fridge</span>.</p>
 <p><span class="ui">→ Cook this</span> opens the recipe. <span class="ui">Other</span> moves on and does not repeat a dish already shown this visit. Up to two smaller cards sit under the hero. <span class="ui">Whole cookbook →</span> opens the Cookbook.</p>
 <p>Below that, two columns, each hidden when empty and showing at most six dishes: <span class="ui">Haven’t cooked lately</span>, for dishes you have cooked before and not in the last 5 days, and <span class="ui">Favorites</span>.</p>
 <p>Home skips dishes you cooked today or yesterday. It also leaves out hidden dishes and dishes that don’t suit your allergies, excluded ingredients or kitchen. A dish is not hidden just for being out of season; the season only changes what comes first. The hemisphere comes from the phone’s region. A region mostly south of the equator, such as Australia, New Zealand, South Africa, Argentina, Chile or Brazil, uses the opposite season. Countries on the equator, and a region the app does not recognise, stay on the northern calendar: winter is December to February, spring March to May, summer June to August, and autumn September to November.</p>
 <p>If nothing is left, Home says “Nothing fits. Clear a filter or open the cookbook.” When you have already passed every pick, it says “That’s every pick for now.” An empty menu says “No dishes on your menu.”</p>
 <div class="clear"></div>
 
-<h2 id="cookbook">3. Cookbook and dish cards</h2>
+<h2 id="cookbook">5. Cookbook and dish cards</h2>
 {{ shot('08_cookbook', 'Cookbook: a grid of dish cards with filters such as Can make now, fridge hints, an I’m hungry button, and a glass tab bar with Cookbook selected', 'The cookbook', cls='side-shot') }}
-<p>The <span class="ui">Cookbook</span> tab is the full list of dishes, as photo cards. The title is Fridge Pick. Dishes you have never made come first, followed by the ones you haven’t had for the longest time, so the grid keeps your meals varied.</p>
+<p>The <span class="ui">Cookbook</span> is a tab on the tab bar and holds the full list of dishes, as photo cards. The title is Fridge Pick. Dishes you have never made come first, followed by the ones you haven’t had for the longest time, so the grid keeps your meals varied.</p>
 <p>Each card can show:</p>
 <ul>
   <li><strong>Name and time</strong>, for example “~8 min”.</li>
@@ -81,7 +114,7 @@
 <p><strong>Tap</strong> a card to open the <a href="#dish-page">dish page</a>. <strong>Long-press</strong> a card for quick actions: <span class="ui">Like</span> / <span class="ui">Unlike</span> and <span class="ui">Hide from menu</span>. After hiding you can tap <span class="ui">Undo</span>; later, restore it in <a href="#menu">Settings → Menu</a>. The <span class="ui">I’m hungry</span> button floats above the tab bar.</p>
 <div class="clear"></div>
 
-<h2 id="filters">4. Filters</h2>
+<h2 id="filters">6. Filters</h2>
 <p>The row of chips on the Cookbook filters the grid. Scroll it sideways to see all of them. Filters combine: for example, <span class="ui">Favorites</span> + <span class="ui">Quick</span> shows only favorite dishes that take about 5 minutes.</p>
 <ul>
   <li><span class="ui">Can make now</span>: only dishes you can cook with what’s in My fridge. While your fridge is empty this chip reads <span class="ui">From my fridge</span> and opens My fridge so you can set it up.</li>
@@ -95,7 +128,7 @@
 </ul>
 <p>If no dish matches, tap <span class="ui">Clear filters</span>.</p>
 
-<h2 id="my-fridge">5. My fridge</h2>
+<h2 id="my-fridge">7. My fridge</h2>
 {{ shot('07_my_fridge', 'My fridge: the Fruits section with individual fruit chips such as Apple, Banana and Strawberry, and a glass tab bar with Fridge selected', 'My fridge', cls='side-shot') }}
 <p>My fridge is the list of products you have at home. Open it with the <span class="ui">Fridge</span> tab, or <span class="ui">Settings → My fridge</span>. The screen title stays <span class="ui">My fridge</span>. Fridge Pick compares it with each dish’s ingredients to show what you can cook right now.</p>
 <h3>How to fill your fridge</h3>
@@ -116,7 +149,7 @@
 <p>You can also tick ingredients on any <a href="#dish-page">dish page</a>; they are saved to My fridge too.</p>
 <div class="clear"></div>
 
-<h2 id="dish-page">6. Dish page</h2>
+<h2 id="dish-page">8. Dish page</h2>
 {{ shot('02_recipe', 'Omelette dish page: photo, ~8 min, Stovetop · no microwave, Last eaten: 1 day ago, all ingredients ticked, You have everything, and an I made this button', 'A dish page', cls='side-shot') }}
 <p>Tap any dish to open its page. From top to bottom you’ll find:</p>
 <ul>
@@ -131,10 +164,10 @@
 <ol class="how">
   <li>Tap an ingredient to tick it. Ticks are saved to My fridge.</li>
   <li>Tap the cart icon next to a missing ingredient to add it to your <a href="#shopping-list">shopping list</a>. It then shows <span class="ui">On list</span>.</li>
-  <li>Missing more than one? Tap <span class="ui">Add N missing to shopping list</span> to add them all at once. Tap <span class="ui">Open</span> in the message to jump to the list.</li>
+  <li>Missing more than one? Tap <span class="ui long">Add N missing to shopping list</span> to add them all at once. Tap <span class="ui">Open</span> in the message to jump to the list.</li>
 </ol>
 <h3>Mark it as made</h3>
-<p>When you’ve cooked it, tap <span class="ui">I made this</span> at the bottom. The dish is marked as eaten today. On the Cookbook it sorts with the dishes you had most recently, and a <span class="ui">Cooked today</span> badge appears. Fridge Pick uses this to suggest things you haven’t had lately.</p>
+<p>When you’ve cooked it, tap <span class="ui">I made this</span> at the bottom. The dish is marked as eaten today. On the Cookbook it sorts with the dishes you had most recently, and a <span class="ui">Cooked today</span> badge appears. Fridge Pick uses this to suggest things you haven’t had lately. After you have cooked a few dishes, the app may occasionally ask you to rate it with the standard rating prompt from Apple (or Google on Android). You can ignore it.</p>
 <h3>More actions</h3>
 <ul>
   <li><strong>Heart</strong> (top right): add to or remove from <a href="#favorites">Favorites</a>.</li>
@@ -144,7 +177,7 @@
 </ul>
 <div class="clear"></div>
 
-<h2 id="share">7. Sharing a recipe card</h2>
+<h2 id="share">9. Sharing a recipe card</h2>
 {{ shot('share_card', 'Shared recipe card for Omelette: dish photo, time, method and calories, a nutrition panel, ingredients, numbered steps and a Fridge Pick footer with the photo credit', 'A shared recipe card', cls='side-shot share-card', h_ratio=2040/1080) }}
 <p>Send any dish to a friend as a good-looking picture card, together with the recipe as text.</p>
 <ol class="how">
@@ -155,7 +188,7 @@
 <p>The recipe steps follow your <a href="#kitchen">kitchen settings</a>, and the amounts follow <a href="#units">Units</a>, just like on the dish page.</p>
 <div class="clear"></div>
 
-<h2 id="favorites">8. Favorites</h2>
+<h2 id="favorites">10. Favorites</h2>
 <ol class="how">
   <li>Tap the heart on a dish page, or long-press a card on the Cookbook and choose <span class="ui">Like</span>.</li>
   <li>Liked dishes get a small red heart on their card.</li>
@@ -163,7 +196,7 @@
 </ol>
 <p>Favorites also count in <a href="#im-hungry">I’m hungry</a>: dishes you love get a boost and show “You love this”. To remove a favorite, tap the heart again or choose <span class="ui">Unlike</span>.</p>
 
-<h2 id="im-hungry">9. I’m hungry</h2>
+<h2 id="im-hungry">11. I’m hungry</h2>
 {{ shot('03_im_hungry', 'I’m hungry: the first question, How much time do you have?, with 5 min, 15 min, No rush and a Skip button', 'I’m hungry questions', cls='side-shot') }}
 <p>Not sure what to eat? Tap <span class="ui">I’m hungry</span> on the Cookbook, above the tab bar, and answer up to four quick questions. Tap one answer, or <span class="ui">Skip</span> any question.</p>
 <ol class="how">
@@ -176,13 +209,13 @@
 <p>Suggestions never include hidden dishes, dishes with your allergens, dishes that need an excluded ingredient, or dishes you can’t cook with your kitchen appliances. If nothing matches perfectly, the closest matches are shown and marked as such.</p>
 <div class="clear"></div>
 
-<h2 id="week-plan">10. Week plan</h2>
+<h2 id="week-plan">12. Week plan</h2>
 {{ shot('05_week_plan', 'Plan tab: the week plan for the coming days, and a glass tab bar with Plan selected', 'The week plan', cls='side-shot') }}
 <p>Plan meals for the next 7 days, starting today, with up to 3 dishes a day. Days can also stay empty.</p>
 <h3>Fill the week automatically</h3>
 <ol class="how">
   <li>Tap <span class="ui">Plan</span> on the tab bar to open <span class="ui">Week plan</span>.</li>
-  <li>Tap <span class="ui">Fill week</span>. Each tap adds one more dish to every day that has room.</li>
+  <li>Tap <span class="ui">Fill week</span>. The button floats above the tab bar, at the bottom right; the same command is in the ⋮ menu. Each tap adds one more dish to every day that has room.</li>
   <li>Tap again for a second or third dish per day.</li>
 </ol>
 <p>Fill week keeps your existing picks, never puts the same dish twice on one day, spreads dishes across the week, and prefers dishes you haven’t had lately. It only uses dishes that suit your allergies, excluded ingredients and kitchen, and never uses hidden dishes.</p>
@@ -196,7 +229,7 @@
 <p><strong>Automatic clean-up.</strong> If you later hide a planned dish, add an allergy or exclude an ingredient, the affected dishes are taken off the plan the next time you open it. A banner tells you how many were removed; tap <span class="ui">Suggest replacements</span> to fill the gaps or <span class="ui">Keep empty</span>.</p>
 <div class="clear"></div>
 
-<h2 id="shopping-list">11. Shopping list</h2>
+<h2 id="shopping-list">13. Shopping list</h2>
 {{ shot('06_shopping_list', 'Shopping list for planned dishes, with unchecked items, a For planned dishes heading and a Reset button', 'The shopping list', cls='side-shot') }}
 <p>The shopping list is built for you from your week plan, plus anything you added from dish pages. Open it with the cart icon in <span class="ui">Week plan</span>, or tap <span class="ui">Open</span> after adding an ingredient on a dish page.</p>
 <ul>
@@ -215,7 +248,7 @@
 <p>Tap the share icon (<span class="ui">Share list</span>) at the top. Fridge Pick sends the items you haven’t ticked yet as a text checklist (with optional extras in a separate block), ready to paste into a messenger or notes app.</p>
 <div class="clear"></div>
 
-<h2 id="menu">12. Settings: Menu and your own dishes</h2>
+<h2 id="menu">14. Settings: Menu and your own dishes</h2>
 <p>Open <span class="ui">Settings</span> with the gear on Home or the Cookbook, and tap <span class="ui">Menu</span> to see every dish in tabs:</p>
 <ul>
   <li><span class="ui">All</span>: every dish.</li>
@@ -234,16 +267,20 @@
   <li>Tap <span class="ui">Add dish</span> (or <span class="ui">Save</span>). Your dish now appears in the Cookbook, on Home when it fits, in suggestions and in the week plan.</li>
 </ol>
 
-<h2 id="kitchen">13. Settings: Kitchen</h2>
-<p>Tell Fridge Pick which appliances you have, and recipes adapt to them. Open <span class="ui">Settings → Kitchen</span> and switch on what you can use: <span class="ui">Stove</span>, <span class="ui">Oven</span>, <span class="ui">Steam cooker</span>, <span class="ui">Microwave</span>, <span class="ui">Toaster</span>, <span class="ui">Blender</span>.</p>
+<h2 id="kitchen">15. Settings: Kitchen</h2>
+{{ shot('11_kitchen', 'Kitchen settings: switches for stove, oven, air fryer, steam cooker, microwave, toaster, blender and multicooker, and two preference switches', 'Kitchen', cls='side-shot marketing', h_ratio=2868/1320) }}
+<p>Tell Fridge Pick which appliances you have, and recipes adapt to them. Open <span class="ui">Settings → Kitchen</span> and switch on what you can use: <span class="ui">Stove (hob)</span>, <span class="ui">Oven</span>, <span class="ui">Air fryer</span>, <span class="ui">Steam cooker</span>, <span class="ui">Microwave</span>, <span class="ui">Toaster</span>, <span class="ui">Blender</span> and <span class="ui">Multicooker</span>.</p>
 <ul>
   <li>When a dish can be made in several ways, the dish page and recipe card show a method you can use. The chip under the dish name tells you which, for example “Steamed · steam over oven”.</li>
-  <li><span class="ui">Prefer steam cooker over oven</span>: when both work (eggs, rice and beans, oatmeal…), the steam method is chosen.</li>
-  <li>The microwave is off by default and never used unless you switch it on.</li>
+  <li><span class="ui long">Prefer steam cooker over oven</span>: when both work (eggs, rice and beans, oatmeal…), the steam method is chosen.</li>
+  <li><span class="ui long">Prefer air fryer over stove and oven</span> appears when the air fryer is on. When both work, the air fryer method is listed first, and the stove or oven method stays on the dish page too.</li>
+  <li>Some dishes have an extra <span class="ui">Multicooker</span> method. It shows only when the multicooker is switched on, and the stove, oven or steam method stays available.</li>
+  <li>The microwave, the air fryer and the multicooker are off by default and are never used unless you switch them on.</li>
   <li>Dishes you can’t cook with your appliances are left out of Home, I’m hungry suggestions and Fill week.</li>
 </ul>
+<div class="clear"></div>
 
-<h2 id="units">14. Settings: Units</h2>
+<h2 id="units">16. Settings: Units</h2>
 {{ shot('09_settings_units', 'Settings: the Units setting with Auto, Metric and Imperial; Auto is selected', 'Units', cls='side-shot') }}
 <p>Recipe amounts, oven temperatures and lengths can show in metric or in US customary units. The recipes themselves stay metric; only the display changes, including on a shared recipe card. Nutrition stays in grams. Open <span class="ui">Settings</span> and find <span class="ui">Units</span>. The choice is saved on the phone, and an open recipe updates when you change it.</p>
 <ul>
@@ -254,23 +291,23 @@
 <p>A line that already gives both, such as 180°C (360°F) or 1 cup (240 ml), keeps the side that matches your choice. Counts, pinches, “to taste”, and spoon measures already written as tsp or tbsp stay as written.</p>
 <div class="clear"></div>
 
-<h2 id="allergies">15. Settings: Allergies</h2>
-<p>Choose your allergens and intolerances from 11 common ones: Gluten, Dairy / lactose, Eggs, Peanuts, Tree nuts, Soy, Fish, Shellfish, Sesame, Celery and Mustard.</p>
+<h2 id="allergies">17. Settings: Allergies</h2>
+<p>Choose your allergens and intolerances from 12 common ones: Gluten, Dairy / lactose, Eggs, Peanuts, Tree nuts, Soy, Fish, Shellfish, Sesame, Celery, Mustard and Mushrooms.</p>
 <ol class="how">
   <li>Open <span class="ui">Settings → Allergies</span>.</li>
   <li>Tap everything you avoid, or <span class="ui">None</span>.</li>
-  <li>Decide on <span class="ui">Hide dishes with my allergens</span>. On (default): those dishes disappear from the Cookbook. Off: they stay visible, dimmed, with a red warning badge.</li>
+  <li>Decide on <span class="ui long">Hide dishes with my allergens</span>. On (default): those dishes disappear from the Cookbook. Off: they stay visible, dimmed, with a red warning badge.</li>
   <li>Tap <span class="ui">Save</span>.</li>
 </ol>
 <p>Whatever you choose, dishes with your allergens are never suggested, planned or shopped for. If only an optional extra contains your allergen, the dish stays and the page tells you to skip that extra. You can also switch hiding on and off with the <span class="ui">Safe for me</span> chip on the Cookbook.</p>
 <p class="note">Allergen information is a convenience based on typical recipes and may be incomplete. Always check product labels. Fridge Pick is not medical advice.</p>
 
-<h2 id="excluded">16. Settings: Excluded ingredients</h2>
+<h2 id="excluded">18. Settings: Excluded ingredients</h2>
 <p>Never cook with olives, mushrooms or fish? Exclude them. Unlike allergies, an excluded ingredient isn’t treated as dangerous: it’s just something you don’t want to use.</p>
 <h3>Exclude an ingredient</h3>
 <ol class="how">
-  <li>Open <span class="ui">Settings → Excluded ingredients</span>.</li>
-  <li>Search for a product or type any ingredient in <span class="ui">Search or type an ingredient</span>, then tap it to exclude it.</li>
+  <li>Open <span class="ui long">Settings → Excluded ingredients</span>.</li>
+  <li>Search for a product or type any ingredient in <span class="ui long">Search or type an ingredient</span>, then tap it to exclude it.</li>
   <li>Or, on a dish page, long-press an ingredient (or use ⋮ → <span class="ui">Exclude an ingredient…</span>) and choose <span class="ui">Never use …</span>. The sheet shows how many dishes need it.</li>
 </ol>
 <ul>
@@ -278,15 +315,21 @@
   <li>If it’s only an optional extra, the dish stays and the extra is left out (the recipe step says “skip it”).</li>
   <li>If a line has alternatives, like “Butter or oil”, the dish still works with the other option.</li>
   <li>Some words cover a family: “fish” also covers tuna, salmon and sardines; “cheese” covers feta and mozzarella.</li>
-  <li><span class="ui">Hide those dishes on home</span> (on by default) hides them from the Cookbook; you’ll still find them in the Menu’s <span class="ui">Excluded</span> tab. The <span class="ui">Without excluded</span> chip on the Cookbook toggles this too.</li>
+  <li><span class="ui long">Hide those dishes on home</span> (on by default) hides them from the Cookbook; you’ll still find them in the Menu’s <span class="ui">Excluded</span> tab. The <span class="ui">Without excluded</span> chip on the Cookbook toggles this too.</li>
   <li>To undo, tap <span class="ui">Allow</span> next to the ingredient, or <span class="ui">Allow … again</span> on a dish page.</li>
 </ul>
 
-<h2 id="privacy-data">17. Your data and offline use</h2>
-<p>Fridge Pick works fully offline and never connects to the internet. There’s no account, and nothing you enter (fridge products, dish history, favorites, week plan, shopping list, allergies, kitchen, units and other settings) leaves your device.</p>
-<p>To delete everything, uninstall the app. Details are in the <a href="{{ rel('/privacy') }}">Privacy Policy</a>.</p>
+<h2 id="privacy-data">19. Your data, sync and backup</h2>
+<p>Fridge Pick works fully offline, and there’s no account.</p>
+<p>I don’t collect any data. Your settings are backed up only to your own iCloud or Google account using Apple’s and Google’s built-in backup, and I can’t access them.</p>
+<h3>iCloud sync on iPhone</h3>
+<p>If you are signed in to iCloud, your settings and personal data sync across your own Apple devices and come back after a reinstall. This covers the products in My fridge, your allergy, kitchen, units and excluded-ingredient settings, your week plan, which dishes you liked, hid or cooked and when, and the dishes you added. Use the same Apple Account on each device. <span class="ui">Settings → iCloud Sync</span> shows the status: “On”, “Last synced …”, or a hint to sign in to iCloud on this device.</p>
+<h3>Backup on Android</h3>
+<p>The Android version is coming soon. It will use Android’s Auto Backup: your settings and data are saved to your own Google account, as part of your Google backup, and restored after a reinstall or when you set up a new phone. This depends on your phone’s backup settings.</p>
+<h3>Deleting your data</h3>
+<p>Uninstalling the app removes its data from that device. A copy kept in your own iCloud or Google account stays there until you remove it in your iCloud or Google account settings. Details are in the <a href="{{ rel('/privacy') }}">Privacy Policy</a>.</p>
 
-<h2 id="faq">18. FAQ</h2>
+<h2 id="faq">20. FAQ</h2>
 {% for item in faq %}
 <details class="faq" id="{{ item.id }}">
   <summary>{{ item.q }}</summary>
@@ -294,7 +337,7 @@
 </details>
 {% endfor %}
 
-<h2 id="help">19. Still need help?</h2>
+<h2 id="help">21. Still need help?</h2>
 <p>Email me at <a href="mailto:dreamcomenull@gmail.com">dreamcomenull@gmail.com</a>. Please include your iPhone model and iOS version, the app version and what happened. More answers are on the <a href="{{ rel('/support') }}">Support page</a>.</p>
 </article>
 </div>
