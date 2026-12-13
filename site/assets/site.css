@@ -117,6 +117,8 @@ th{background:var(--mint-50)}
 @media print{.site-header,.site-footer,.toc{display:none}}
 .article-meta{color:var(--muted);font-size:.92rem;margin:.2em 0 1em}
 .article-back{margin-top:2em}
+.article p>img{display:block;margin:1.4em auto;max-width:min(100%,320px)}
+.article img.raw-shot{display:block;margin:1.4em auto;max-width:min(100%,300px);border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .article-list{list-style:none;padding:0}
 .article-list li{border-top:1px solid var(--line);padding:1em 0}
 .article-list h2{border:0;margin:.1em 0 .2em;padding:0;font-size:1.25rem}

@@ -43,6 +43,7 @@ Body text in Markdown.
 | `description` | yes | One or two sentences. Used as the meta description, og/twitter description, index summary and JSON-LD description. |
 | `date` | no | Publication date, `YYYY-MM-DD`. Shown on the article and the index; used for sorting, `datePublished` and sitemap `lastmod`. |
 | `updated` | no | Last update, `YYYY-MM-DD`. Shown as "Updated …"; used for `dateModified` and sitemap `lastmod`. |
+| `faq` | no | Text of one `## ` heading in the article. Every `### ` question under it, with the text up to the next heading as its answer, is also emitted as `FAQPage` JSON-LD, so the schema always matches the visible FAQ. The build fails if the heading is missing or has no `###` question with an answer. Text between the `##` heading and the first `###` is not part of the FAQ. |
 | `image` | no | og/twitter/JSON-LD image: a site path starting with `/` (relative to the site root, e.g. `/assets/img/og-en.jpg`) or an `https://` URL. Without it the default `og-en.jpg` is used. The image is not shown inside the article. |
 
 Rules:
@@ -60,7 +61,8 @@ Rules:
   If the body begins with a `# Heading`, it is dropped so the title is not repeated.
 - Links to site pages: write `[manual]({{ '/manual/' | relative_url }})` or `[privacy]({{ '/privacy' | relative_url }})`,
   as on the existing pages. A plain `/manual/` link would miss the `/fridge-pick-support` prefix.
-- Images inside the article must be served from this site (the Content-Security-Policy allows `img-src 'self'`).
+- Images inside the article must be served from this site (the Content-Security-Policy allows `img-src 'self'`). Put them in `site/assets/img/` (720 px wide WebP) and reference them as `![alt]({{ '/assets/img/name-720.webp' | relative_url }})`. Images in a paragraph are centred and at most 320 px wide. A plain app screenshot without a device frame can use `<img class="raw-shot" src="{{ '/assets/img/name-720.webp' | relative_url }}" width="720" height="1564" alt="…">` to get rounded corners and a border.
+- Store badge: use the site's own official badge file, as in the call to action of `what-can-i-cook.md` (`<a class="store-badge" …><img src="{{ '/assets/app-store-badge-black.svg' | relative_url }}" …></a>`). Do not add a Google Play badge until `stores.google_play` is set in `site/config.json`.
 - English only. The build fails if `/ru/` or a Russian hreflang appears.
 
 ## Build
