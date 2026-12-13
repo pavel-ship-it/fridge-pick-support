@@ -126,7 +126,7 @@ def md_page(key):
 ARTICLES_DIR = os.path.join(HERE, 'content', 'en', 'articles')
 SLUG_RE = re.compile(r'\A[a-z0-9]+(?:-[a-z0-9]+)*\Z')
 DATE_RE = re.compile(r'\A\d{4}-\d{2}-\d{2}\Z')
-ARTICLE_KEYS = {'title', 'description', 'date', 'updated', 'image'}
+ARTICLE_KEYS = {'title', 'description', 'date', 'updated', 'image', 'faq'}
 
 
 def check_date(path, key, val):
@@ -162,14 +162,40 @@ def load_articles():
         if image and not (image.startswith('/') or image.startswith('https://')):
             raise SystemExit(f'{relp}: front matter image must be a site path starting with / or an https:// URL')
         body = render_md(src)
+        faq = faq_items(relp, body, meta['faq'].strip()) if meta.get('faq') else None
         # The page adds the title as <h1>; drop a leading Markdown "# Title" so it is not repeated.
         body = re.sub(r'\A\s*<h1[^>]*>.*?</h1>\s*', '', body, count=1, flags=re.S)
         articles.append(dict(slug=slug, url=f'/articles/{slug}/', title=meta['title'].strip(),
                              description=meta['description'].strip(), date=meta.get('date') or None,
-                             updated=meta.get('updated') or None, image=image, body=body))
+                             updated=meta.get('updated') or None, image=image, body=body, faq=faq))
     dated = sorted([a for a in articles if a['date']], key=lambda a: (a['date'], a['slug']), reverse=True)
     undated = [a for a in articles if not a['date']]
     return dated + undated
+
+
+def faq_items(relp, body, heading):
+    """Q&A pairs for FAQPage JSON-LD, read from the rendered article so the schema always matches the visible text.
+
+    The front matter key faq names an <h2>. Each <h3> under it is a question; the text up to the next <h3>/<h2>
+    is its answer. Text between the <h2> and the first <h3> is not part of the FAQ.
+    """
+    for sec in re.split(r'(?=<h2[ >])', body):
+        m = re.match(r'<h2[^>]*>(.*?)</h2>', sec, flags=re.S)
+        if not m or strip_tags(m.group(1)) != heading:
+            continue
+        parts = re.split(r'<h3[^>]*>(.*?)</h3>', sec[m.end():], flags=re.S)
+        items = [(strip_tags(parts[i]), strip_tags(parts[i + 1])) for i in range(1, len(parts) - 1, 2)]
+        items = [(q, a) for q, a in items if q and a]
+        if not items:
+            raise SystemExit(f'{relp}: faq section {heading!r} has no <h3> question with an answer')
+        return items
+    raise SystemExit(f'{relp}: front matter faq: no "## {heading}" heading in the article')
+
+
+def faq_ld(a):
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'en', 'url': abs_(a['url']),
+            'mainEntity': [{'@type': 'Question', 'name': q,
+                            'acceptedAnswer': {'@type': 'Answer', 'text': ans}} for q, ans in a['faq']]}
 
 
 def image_url(image):
@@ -295,6 +321,8 @@ def main():
                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': abs_(u)}
                                     for i, (n, u) in enumerate(page['crumbs'])]}))
             page['jsonld'].append(ld(article_ld(a)))
+            if a['faq']:
+                page['jsonld'].append(ld(faq_ld(a)))
             body = env.get_template('article.html').render(lang='en', t=T, page=page, a=a)
             write_page(env, page, body, a['url'])
             sitemap_extra.append((a['url'], a['updated'] or a['date'] or CFG['lastmod'], '0.7'))
