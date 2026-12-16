@@ -2,6 +2,7 @@
 title: What Can I Cook With What's in My Fridge?
 description: What can I cook with what's in my fridge? Tick what you have and Fridge Pick shows 15-minute dishes. Free, offline, no account, no data collected.
 date: 2026-12-13
+updated: 2026-12-16
 faq: What do people ask before trying Fridge Pick?
 ---
 
@@ -37,9 +38,9 @@ Each Cookbook card can show **Can make now**, **Missing: tomato** or **You have 
 
 <img class="raw-shot" src="{{ '/assets/img/12_cookbook_hints-720.webp' | relative_url }}" width="720" height="1564" alt="Fridge Pick Cookbook cards showing the hints Can make now (Cheese plate), Missing: tomato (Chickpea salad) and You have 4/7 (Chickpea stew), with the I'm hungry button">
 
-## Is every dish really 15 minutes or less?
+## Are the dishes really ready in 15 minutes?
 
-Yes. Every built-in dish takes 15 minutes or less, and the Quick filter narrows that to about 5 minutes. The cookbook is small and curated: quick dishes, with more being added. It isn't a huge recipe index, so you get a short list of 15-minute dinner ideas you can actually finish tonight.
+Mostly. The built-in cookbook is built around 15-minute dishes: most take 15 minutes or less, with a few longer options, up to 25 minutes. The Quick filter shows dishes of about 5 minutes or less. The cookbook is small and curated, with more being added: a short list of 15-minute dinner ideas you can finish tonight.
 
 The dishes include oatmeal, omelettes, toasties, Greek salad and salmon with rice. Each has a photo, ingredients, numbered steps and approximate nutrition per serving: calories, protein, carbs and fat. On a dish page the ingredient counter reads something like **You have 3/5** or **You have everything**. When you've cooked it, tap **I made this** and Fridge Pick remembers, so it can mix things up next time.
 
@@ -83,7 +84,7 @@ Yes. The Plan tab covers the next 7 days, up to 3 dishes a day, and **Fill week*
 
 ## Does Fridge Pick work offline without an account?
 
-Yes. Fridge Pick is an offline recipe app: all dishes, recipes and photos are built in, so it works fully offline. You only need a connection to install or update it from the App Store, or to open the manual and support pages in your browser. There's no account or sign-up, and no analytics, ads or tracking. I don't collect any data.
+Yes. Fridge Pick is an offline recipe app: all dishes, recipes and photos are built in, so it works fully offline. You only need a connection to install or update it from the App Store, or to open the manual and support pages in your browser. There's no account, and no analytics, ads or tracking. I don't collect any data.
 
 Your data is backed up only to your own iCloud or Google account using Apple's and Google's built-in backup, and I can't access it. On iPhone, if you're signed in to iCloud, your fridge, week plan, likes, cooking history and settings also sync between your own Apple devices. To delete everything, uninstall the app; a copy in your own iCloud stays there until you remove it in your iCloud settings. The [privacy policy]({{ '/privacy' | relative_url }}) has the details.
 
@@ -93,7 +94,7 @@ A few small things sit around the main job. Heart your favorites, hide dishes yo
 
 ## How do I try Fridge Pick tonight?
 
-Install Fridge Pick from the [App Store](https://apps.apple.com/app/id6828103127). It's free, with no in-app purchases or subscriptions. On first launch, a short setup asks about your allergies (allergen information may be incomplete, so check labels), your kitchen, ingredients you don't like and what's in your fridge, and you can skip any step. An optional quick tour follows. Then you land on Home: tick what you have and cook the dish at the top.
+Install Fridge Pick from the [App Store](https://apps.apple.com/app/id6828103127). It's free, with no in-app purchases or subscriptions. On first launch, setup asks about your allergies (allergen information may be incomplete, so check labels), your kitchen, ingredients you don't like and what's in your fridge, and you can skip any step. Then Home opens: tick what you have and cook.
 
 Android is coming soon, with no release date yet. Questions about the app? [Support & FAQ]({{ '/support' | relative_url }}) has the common answers, or write to [dreamcomenull@gmail.com](mailto:dreamcomenull@gmail.com).
 
@@ -103,15 +104,15 @@ Mostly three things: what to cook from the fridge, whether a free recipe app can
 
 ### What can I cook with what's in my fridge?
 
-Tick the products you already have and start from that list, not from a recipe you then have to shop for. Fridge Pick is a free iPhone app — no in-app purchases or subscriptions; Android is coming soon — that does this on your phone: you mark what's in My fridge, Home leads with a dish you can make, and the Cookbook labels the rest **Can make now**, **Missing: tomato**, or **You have 4/7**. Every built-in dish is ready in 15 minutes or less, salt, pepper, oil and water are treated as already at home, and the app works fully offline with no account.
+Tick the products you already have and start from that list, not from a recipe you then have to shop for. Fridge Pick is a free iPhone app — no in-app purchases or subscriptions; Android is coming soon — that does this on your phone: you mark what's in My fridge, Home leads with a dish you can make, and the Cookbook labels the rest **Can make now**, **Missing: tomato**, or **You have 4/7**. The cookbook is built around 15-minute dishes: most take 15 minutes or less, with a few longer options, up to 25 minutes; salt, pepper, oil and water are treated as already at home, and the app works fully offline with no account.
 
 ### Is there a free recipe app that works offline and doesn't need an account?
 
-Yes. Fridge Pick is free, with no in-app purchases or subscriptions. It is a recipe and meal-planning app on the App Store now (Android is coming soon) that needs no sign-up and doesn't collect your data. All dishes, recipes and photos are built in, so it works fully offline; you only need a connection to install or update it from the store. Your fridge list, plan, shopping list and settings stay on your phone and in your own iCloud, and I can't access them.
+Yes. Fridge Pick is free, with no in-app purchases or subscriptions. It is a recipe and meal-planning app on the App Store now (Android is coming soon) that needs no sign-up and doesn't collect your data. All dishes, recipes and photos are built in, so it works fully offline; you only need a connection to install or update it from the store. Your fridge list, plan, shopping list and settings are saved on your phone, and on iPhone they sync and are backed up only through your own iCloud; I can't access them.
 
 ### How do I find a 15-minute meal from the ingredients I already have?
 
-In Fridge Pick, every dish in the built-in cookbook takes 15 minutes or less, and a Quick filter narrows that to about 5 minutes. Tick what's in your fridge, then either cook the pick on Home, turn on **Can make now** in the Cookbook, or tap I'm hungry, answer up to four short questions — time, hunger, craving, and whether to use your fridge — and get 3–5 dishes, each with a reason such as "You have everything" or "Ready in 5 min."
+In Fridge Pick, the built-in cookbook is built around 15-minute dishes: most take 15 minutes or less, with a few longer options, up to 25 minutes. A Quick filter shows dishes of about 5 minutes or less. Tick what's in your fridge, then either cook the pick on Home, turn on **Can make now** in the Cookbook, or tap I'm hungry, answer up to four short questions — time, hunger, craving, and whether to use your fridge — and get 3–5 dishes, each with a reason such as "You have everything" or "Ready in 5 min."
 
 ---
 
@@ -123,4 +124,4 @@ Free, no in-app purchases or subscriptions. Android is coming soon.
 
 Allergen information is for convenience only and may be incomplete; always check product labels. Fridge Pick is not medical advice. Nutrition values are approximate, per serving.
 
-*Last updated: 13 December 2026*
+*Last updated: 16 December 2026*

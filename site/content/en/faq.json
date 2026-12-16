@@ -22,7 +22,7 @@
  {
   "id": "faq-quick",
   "q": "What counts as “Quick”?",
-  "a": "<p>The <span class=\"ui\">Quick</span> filter shows dishes that take about 5 minutes or less. All built-in dishes take 15 minutes or less.</p>"
+  "a": "<p>The <span class=\"ui\">Quick</span> filter shows dishes that take about 5 minutes or less. The built-in cookbook is built around 15-minute dishes: most take 15 minutes or less, with a few longer options up to 25 minutes.</p>"
  },
  {
   "id": "faq-badges",
