@@ -8,7 +8,7 @@ faq: What do people ask before switching from SuperCook?
 SuperCook is still a strong, free tool if you want the longest list of recipes matched to a large pantry. If you like that idea — tick what you have, see what you can cook — but want something smaller and quicker, I built Fridge Pick, and this is my honest take on it as a SuperCook alternative. [Fridge Pick]({{ '/' | relative_url }}) is a free iPhone app, no in-app purchases or subscriptions, with Android coming soon. It offers dozens of quick dishes, with more being added, built around 15-minute dishes, most of them 15 minutes or less. It works offline, needs no account and collects no data. It is not 11 million web recipes, and that is the trade.
 ## What does SuperCook do well?
 
-SuperCook does the core job well: you build a pantry from more than 2,000 ingredients and it shows recipes you can make with them. Its store listings describe over 11 million recipes from 18,000 recipe websites in 20 languages, It's free to download on the App Store.
+SuperCook does the core job well: you build a pantry from more than 2,000 ingredients and it shows recipes you can make with them. Its store listings describe over 11 million recipes from 18,000 recipe websites in 20 languages. It's free to download on the App Store.
 
 The same description is on the [App Store](https://apps.apple.com/us/app/supercook-recipe-by-ingredient/id1477747816) and [Google Play](https://play.google.com/store/apps/details?id=com.supercook.app&hl=en) listings (checked 7 December 2026), plus a website, [supercook.com](https://www.supercook.com/).
 

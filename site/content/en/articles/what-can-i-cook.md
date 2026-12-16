@@ -38,7 +38,7 @@ Each Cookbook card can show **Can make now**, **Missing: tomato** or **You have 
 
 <img class="raw-shot" src="{{ '/assets/img/12_cookbook_hints-720.webp' | relative_url }}" width="720" height="1564" alt="Fridge Pick Cookbook cards showing the hints Can make now (Cheese plate), Missing: tomato (Chickpea salad) and You have 4/7 (Chickpea stew), with the I'm hungry button">
 
-## Is every dish really 15 minutes or less?
+## Are the dishes really ready in 15 minutes?
 
 Mostly. The built-in cookbook is built around 15-minute dishes: most take 15 minutes or less, with a few longer options, up to 25 minutes. The Quick filter shows dishes of about 5 minutes or less. The cookbook is small and curated, with more being added: a short list of 15-minute dinner ideas you can finish tonight.
 
