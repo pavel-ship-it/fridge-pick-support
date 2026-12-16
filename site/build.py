@@ -49,7 +49,7 @@ URLS = {
 PAGES = {
     'home': dict(title='Fridge Pick: Quick Meal Ideas from What’s in Your Fridge (iPhone; Android coming soon)',
                  og_title='Fridge Pick: Quick Meal Ideas',
-                 description='Tick what’s in your fridge and Home shows what you can cook right now. Quick recipes (15 min or less), a cookbook, I’m hungry suggestions, a week plan and a shopping list. Metric or imperial units. Offline, no account.'),
+                 description='Tick what’s in your fridge and Home shows what you can cook right now. A cookbook built around 15-minute dishes, I’m hungry suggestions, a week plan and a shopping list. Metric or imperial units. Offline, no account.'),
     'manual': dict(title='Fridge Pick User Manual: How to Use Every Feature', crumb='User manual',
                    description='Step-by-step guide to Fridge Pick: first setup, the quick tour, Home, the Cookbook, My fridge and individual fruits, Seasonal, units, dish pages, sharing recipe cards, I’m hungry, week plan, shopping list, kitchen, iCloud sync and backup, and FAQ.'),
     'support': dict(title='Support – Fridge Pick', crumb='Support',
@@ -177,14 +177,18 @@ def faq_items(relp, body, heading):
     """Q&A pairs for FAQPage JSON-LD, read from the rendered article so the schema always matches the visible text.
 
     The front matter key faq names an <h2>. Each <h3> under it is a question; the text up to the next <h3>/<h2>
-    is its answer. Text between the <h2> and the first <h3> is not part of the FAQ.
+    is its answer, or up to the first <hr> (Markdown ---) if one comes first. Text between the <h2> and the
+    first <h3> is not part of the FAQ.
     """
     for sec in re.split(r'(?=<h2[ >])', body):
         m = re.match(r'<h2[^>]*>(.*?)</h2>', sec, flags=re.S)
         if not m or strip_tags(m.group(1)) != heading:
             continue
         parts = re.split(r'<h3[^>]*>(.*?)</h3>', sec[m.end():], flags=re.S)
-        items = [(strip_tags(parts[i]), strip_tags(parts[i + 1])) for i in range(1, len(parts) - 1, 2)]
+        # A horizontal rule (Markdown ---) ends an answer, so a CTA or sign-off placed after
+        # the FAQ's last question, below the rule, is not pulled into the FAQPage JSON-LD.
+        items = [(strip_tags(parts[i]), strip_tags(re.split(r'<hr\b[^>]*>', parts[i + 1], maxsplit=1)[0]))
+                 for i in range(1, len(parts) - 1, 2)]
         items = [(q, a) for q, a in items if q and a]
         if not items:
             raise SystemExit(f'{relp}: faq section {heading!r} has no <h3> question with an answer')
@@ -355,7 +359,7 @@ def home_ld(page):
         'My fridge: tick the products you have, including individual fruits, and see dishes you can make now',
         'Seasonal dishes: an In season line on Home and a Seasonal filter, using the hemisphere of your region',
         'Units: Auto (from the phone), Metric or Imperial',
-        'Quick dishes, 15 minutes or less, with photos, recipes and nutrition per serving',
+        'Quick dishes built around 15-minute dishes, with photos, recipes and nutrition per serving',
         "I'm hungry: answer a few quick questions and get 3–5 dish suggestions",
         'Week plan for the next 7 days with Fill week and replacement suggestions',
         'Shopping list built from your week plan, shareable as text',
